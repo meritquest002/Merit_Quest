@@ -1,0 +1,676 @@
+[
+    {"Title": "রসায়ন ২য় পত্র"},
+{
+"Chapter": "পরিবেশ রসায়ন",
+"Topic": [
+{
+"TopicName": "বায়ুমণ্ডল",
+"Explanation": "বায়ুমণ্ডলে গ্যাসের মোট ভর প্রায় 5.5 × 10^15 ton। উচ্চতা ও তাপমাত্রার পরিবর্তনের ভিত্তিতে বায়ুমণ্ডলকে প্রধানত troposphere, stratosphere, mesosphere এবং thermosphere বা ionosphere—এই চারটি স্তরে ভাগ করা হয়।"
+},
+{
+"TopicName": "Troposphere",
+"Explanation": "Troposphere ভূপৃষ্ঠ থেকে প্রায় 0-12 km পর্যন্ত বিস্তৃত। মেরু অঞ্চলে এর উচ্চতা প্রায় 8 km এবং বিষুবীয় অঞ্চলে প্রায় 16 km। বায়ুমণ্ডলের মোট ভরের প্রায় 75% এই স্তরে থাকে।"
+},
+{
+"TopicName": "Troposphere-এর উপাদান",
+"Explanation": "Troposphere-এ প্রধান গ্যাস হলো N2 প্রায় 78.09%, O2 প্রায় 20.95%, Ar প্রায় 0.93%, CO2 প্রায় 0.033% এবং জলীয় বাষ্প। আবহাওয়া পরিবর্তন, মেঘ ও বৃষ্টি মূলত এই স্তরেই ঘটে।"
+},
+{
+"TopicName": "Lapse Rate",
+"Explanation": "Troposphere-এ উচ্চতা বৃদ্ধির সঙ্গে সঙ্গে প্রতি kilometer-এ প্রায় 6.5°C হারে তাপমাত্রা কমে। এই তাপমাত্রা হ্রাসের হারকে lapse rate বলে।"
+},
+{
+"TopicName": "Tropopause",
+"Explanation": "Troposphere-এর শেষ প্রান্তকে tropopause বলে। এখানে তাপমাত্রা প্রায় ধ্রুব থাকে এবং তাপমাত্রা প্রায় -55°C। এটি troposphere ও stratosphere-এর মধ্যবর্তী সীমানা।"
+},
+{
+"TopicName": "Stratosphere",
+"Explanation": "Stratosphere প্রায় 12 km থেকে 50 km পর্যন্ত বিস্তৃত। এই স্তরে ozone layer থাকে এবং মেঘ-বৃষ্টি প্রায় থাকে না। তাই jet plane চলাচলের জন্য এই স্তর উপযোগী।"
+},
+{
+"TopicName": "Ozone Layer",
+"Explanation": "Stratosphere-এর 20-30 km অঞ্চলে ozone বা O3-এর ঘনত্ব সবচেয়ে বেশি, প্রায় 10 ppm। Ozone layer সূর্যের ক্ষতিকর UV-B ও UV-C রশ্মি শোষণ করে জীবজগতকে রক্ষা করে।"
+},
+{
+"TopicName": "Chapman Mechanism",
+"Explanation": "Stratosphere-এ ozone তৈরি ও ভাঙার প্রাকৃতিক চক্রকে Chapman mechanism বলে। UV রশ্মির প্রভাবে O2 ভেঙে O atom তৈরি হয়: O2 → O + O। এরপর O + O2 + M → O3 + M বিক্রিয়ায় ozone তৈরি হয়। এখানে M হলো নিষ্ক্রিয় অণু।"
+},
+{
+"TopicName": "Stratosphere-এ তাপমাত্রা বৃদ্ধি",
+"Explanation": "Stratosphere-এ ozone UV radiation শোষণ করে। তাই উচ্চতা বৃদ্ধির সঙ্গে তাপমাত্রা বাড়ে এবং প্রায় 2°C পর্যন্ত পৌঁছাতে পারে।"
+},
+{
+"TopicName": "Mesosphere",
+"Explanation": "Mesosphere প্রায় 50 km থেকে 85 km পর্যন্ত বিস্তৃত। এই স্তরে উচ্চতা বাড়লে তাপমাত্রা দ্রুত কমে এবং বায়ুমণ্ডলের সর্বনিম্ন তাপমাত্রা প্রায় -92°C পর্যন্ত হতে পারে। উল্কাপিণ্ড এই স্তরে এসে পুড়ে যায়।"
+},
+{
+"TopicName": "Thermosphere বা Ionosphere",
+"Explanation": "Thermosphere বা ionosphere প্রায় 85 km থেকে 500 km পর্যন্ত বিস্তৃত। এখানে UV ও X-ray radiation-এর কারণে গ্যাসীয় অণুগুলো ionized অবস্থায় থাকে, যেমন O2+ ও NO+।"
+},
+{
+"TopicName": "Ionosphere-এর বৈশিষ্ট্য",
+"Explanation": "Ionosphere-এ উচ্চতা বৃদ্ধির সঙ্গে তাপমাত্রা প্রায় 1200°C পর্যন্ত বাড়তে পারে। এখান থেকে radio wave প্রতিফলিত হয়ে পৃথিবীতে ফিরে আসে, তাই বেতার যোগাযোগে এই স্তর গুরুত্বপূর্ণ।"
+},
+{
+"TopicName": "Boyle-এর সূত্র",
+"Explanation": "স্থির তাপমাত্রা ও নির্দিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক। অর্থাৎ V ∝ 1/P। তাই PV = K এবং P1V1 = P2V2।"
+},
+{
+"TopicName": "Boyle সূত্রের গ্রাফ",
+"Explanation": "Boyle সূত্রে P বনাম V গ্রাফ rectangular hyperbola বা isotherm হয়। PV বনাম P বা PV বনাম V গ্রাফ অক্ষের সমান্তরাল সরলরেখা হয়। 1/V বনাম P গ্রাফ মূলবিন্দুগামী সরলরেখা হয়।"
+},
+{
+"TopicName": "Charles-এর সূত্র",
+"Explanation": "স্থির চাপে নির্দিষ্ট ভরের গ্যাসের আয়তন তার পরম তাপমাত্রার সমানুপাতিক। সূত্র: Vt = V0(1 + t/273.15), V ∝ T এবং V1/T1 = V2/T2।"
+},
+{
+"TopicName": "পরম শূন্য তাপমাত্রা",
+"Explanation": "যে তাপমাত্রায় তাত্ত্বিকভাবে গ্যাসের আয়তন শূন্য হয়, তাকে পরম শূন্য তাপমাত্রা বলে। Celsius scale-এ এর মান -273.15°C।"
+},
+{
+"TopicName": "Charles সূত্রের গ্রাফ",
+"Explanation": "Charles সূত্রে V বনাম t(°C) গ্রাফ isobar বা সমচাপীয় রেখা, যা t-axis-কে -273.15°C বিন্দুতে ছেদ করে। V বনাম T(K) গ্রাফ মূলবিন্দুগামী সরলরেখা হয়।"
+},
+{
+"TopicName": "Gay-Lussac-এর চাপীয় সূত্র",
+"Explanation": "স্থির আয়তনে নির্দিষ্ট ভরের গ্যাসের চাপ তার পরম তাপমাত্রার সমানুপাতিক। সূত্র: P ∝ T এবং P1/T1 = P2/T2। এর গ্রাফকে isochore বা সমআয়তন রেখা বলে।"
+},
+{
+"TopicName": "আদর্শ গ্যাস সমীকরণ",
+"Explanation": "Boyle, Charles এবং Avogadro সূত্রের সমন্বয়ে আদর্শ গ্যাস সমীকরণ পাওয়া যায়: PV = nRT। যেহেতু n = W/M, তাই PV = (W/M)RT এবং M = WRT/PV।"
+},
+{
+"TopicName": "গ্যাসের ঘনত্ব",
+"Explanation": "গ্যাসের ঘনত্ব d = W/V। আদর্শ গ্যাস সমীকরণ থেকে d = PM/RT পাওয়া যায়। এখানে P হলো চাপ, M হলো molar mass, R হলো gas constant এবং T হলো absolute temperature।"
+},
+{
+"TopicName": "Universal Gas Constant",
+"Explanation": "Universal gas constant R-এর মান L-atm এককে 0.0821 L·atm·mol^-1·K^-1, SI এককে 8.314 J·mol^-1·K^-1 এবং CGS এককে 8.314 × 10^7 erg·mol^-1·K^-1।"
+},
+{
+"TopicName": "Boltzmann Constant",
+"Explanation": "Boltzmann constant k হলো একক অণুর জন্য gas constant। সূত্র: k = R/NA = 8.314/(6.023 × 10^23) = 1.38 × 10^-23 J·K^-1·molecule^-1।"
+},
+{
+"TopicName": "Dalton-এর আংশিক চাপ সূত্র",
+"Explanation": "রাসায়নিকভাবে বিক্রিয়াহীন গ্যাস মিশ্রণের মোট চাপ, উপাদান গ্যাসগুলোর আংশিক চাপের যোগফলের সমান। সূত্র: Ptotal = p1 + p2 + p3 + ...।"
+},
+{
+"TopicName": "আংশিক চাপ ও মোল ভগ্নাংশ",
+"Explanation": "কোনো গ্যাস মিশ্রণে A গ্যাসের mole সংখ্যা nA এবং মোট mole সংখ্যা n হলে, pA/P = nA/n = XA। তাই আংশিক চাপ = mole fraction × total pressure।"
+},
+{
+"TopicName": "জলীয় বাষ্পের উপস্থিতিতে শুষ্ক গ্যাসের চাপ",
+"Explanation": "কোনো গ্যাস পানি উপর সংগ্রহ করলে মোট চাপের মধ্যে শুষ্ক গ্যাসের চাপ ও জলীয় বাষ্পের চাপ থাকে। সূত্র: Ptotal = Pdry gas + f। এখানে f হলো নির্দিষ্ট তাপমাত্রায় জলীয় বাষ্পের চাপ।"
+},
+{
+"TopicName": "Graham-এর ব্যাপন সূত্র",
+"Explanation": "নির্দিষ্ট তাপমাত্রা ও চাপে কোনো গ্যাসের ব্যাপন বা নিঃসরণের হার তার ঘনত্ব বা molar mass-এর বর্গমূলের ব্যস্তানুপাতিক। সূত্র: r ∝ 1/√d ∝ 1/√M।"
+},
+{
+"TopicName": "Graham সূত্রের সমন্বিত রূপ",
+"Explanation": "দুই গ্যাসের জন্য r1/r2 = √(d2/d1) = √(M2/M1)। সমান আয়তনের ক্ষেত্রে r = V/t হওয়ায় r1/r2 = t2/t1।"
+},
+{
+"TopicName": "গ্যাসের গতীয় সমীকরণ",
+"Explanation": "গ্যাসের kinetic theory অনুযায়ী গ্যাসের চাপ, আয়তন ও অণুগুলোর গতির সম্পর্ক হলো PV = 1/3 mNc²। এখানে c হলো root mean square velocity বা RMS velocity।"
+},
+{
+"TopicName": "RMS Velocity",
+"Explanation": "গ্যাস অণুগুলোর গড় বর্গবেগের বর্গমূলকে RMS velocity বলে। সূত্র: c = √(3RT/M) = √(3P/d)। এখানে M অবশ্যই kg এককে নিতে হবে যদি R = 8.314 SI এককে ব্যবহার করা হয়।"
+},
+{
+"TopicName": "গ্যাসের মোট গতিশক্তি",
+"Explanation": "n mole গ্যাসের মোট গতিশক্তি Ek = 3/2 nRT = 3/2 (W/M)RT। একটি অণুর গড় গতিশক্তি = 3/2 RT/NA = 3/2 kT।"
+},
+{
+"TopicName": "বাস্তব গ্যাসের বিচ্যুতি",
+"Explanation": "আদর্শ গ্যাসের জন্য compressibility factor Z = PV/RT = 1। কিন্তু বাস্তব গ্যাসের ক্ষেত্রে Z ≠ 1 হয়, কারণ অণুগুলোর নিজস্ব আয়তন ও আন্তঃআণবিক আকর্ষণ থাকে।"
+},
+{
+"TopicName": "Amagat's Curve",
+"Explanation": "Amagat's curve-এ বাস্তব গ্যাসের Z মান চাপের সঙ্গে পরিবর্তিত হয়। H2 ও He সাধারণত সবসময় Z > 1 দেখায় এবং আদর্শ গ্যাস থেকে ধনাত্মক বিচ্যুতি প্রদর্শন করে।"
+},
+{
+"TopicName": "N2, O2 ও CO2-এর Z পরিবর্তন",
+"Explanation": "N2, O2 ও CO2-এর ক্ষেত্রে চাপ বাড়ালে প্রথমে Z-এর মান 1 থেকে কমে সর্বনিম্ন হয়, পরে চাপ আরও বাড়ালে Z দ্রুত বাড়তে থাকে। এটি বাস্তব গ্যাসের attractive ও repulsive effect-এর কারণে ঘটে।"
+},
+{
+"TopicName": "Van der Waals Equation",
+"Explanation": "এক mole বাস্তব গ্যাসের জন্য van der Waals equation হলো (P + a/V²)(V - b) = RT। এখানে a pressure correction এবং b volume correction নির্দেশ করে।"
+},
+{
+"TopicName": "Pressure Correction",
+"Explanation": "বাস্তব গ্যাসে আন্তঃআণবিক আকর্ষণের কারণে অণুগুলো পাত্রের দেয়ালে আদর্শ গ্যাসের তুলনায় কম চাপ দেয়। তাই pressure correction হিসেবে a/V² যোগ করা হয়।"
+},
+{
+"TopicName": "Volume Correction",
+"Explanation": "বাস্তব গ্যাসের অণুগুলোর নিজস্ব আয়তন আছে। তাই গ্যাসের কার্যকর আয়তন V থেকে b বাদ দেওয়া হয়। এখানে b = 4 × অণুর প্রকৃত আয়তন।"
+},
+{
+"TopicName": "Boyle Temperature",
+"Explanation": "যে নির্দিষ্ট তাপমাত্রায় বাস্তব গ্যাস বিস্তৃত চাপের পরিসরে প্রায় আদর্শ গ্যাসের মতো আচরণ করে, তাকে Boyle temperature বলে।"
+},
+{
+"TopicName": "পানির ক্ষরতা",
+"Explanation": "পানিতে Ca2+, Mg2+ ও Fe2+ ion-এর bicarbonate, chloride ও sulfate salt দ্রবীভূত থাকলে সাবানের ফেনা হতে বাধা দেয়। এই অবস্থাকে পানির hardness বা ক্ষরতা বলে।"
+},
+{
+"TopicName": "অস্থায়ী ক্ষরতা",
+"Explanation": "অস্থায়ী ক্ষরতা calcium বা magnesium bicarbonate, যেমন Ca(HCO3)2-এর কারণে হয়। এটি পানি ফুটিয়ে দূর করা যায়।"
+},
+{
+"TopicName": "স্থায়ী ক্ষরতা",
+"Explanation": "স্থায়ী ক্ষরতা chloride ও sulfate salt যেমন CaCl2 ও MgSO4-এর কারণে হয়। এটি ফুটিয়ে দূর করা যায় না; soda method বা permutit ion exchange resin পদ্ধতি ব্যবহার করতে হয়।"
+},
+{
+"TopicName": "DO",
+"Explanation": "DO বা dissolved oxygen হলো পানিতে দ্রবীভূত oxygen-এর পরিমাণ। ভালো পানির জন্য অনুকূল DO মান প্রায় 4-6 mg/L বা ppm।"
+},
+{
+"TopicName": "BOD",
+"Explanation": "BOD বা biochemical oxygen demand হলো অণুজীব দ্বারা পানির জৈব বর্জ্য ভাঙতে প্রয়োজনীয় oxygen-এর পরিমাণ। BOD = 1 ppm হলে পানি খুব ভালো এবং BOD ≥ 10 ppm হলে পানি দূষিত ধরা হয়।"
+},
+{
+"TopicName": "COD",
+"Explanation": "COD বা chemical oxygen demand হলো পানিতে উপস্থিত রাসায়নিক ও জৈব পদার্থকে জারিত করতে প্রয়োজনীয় মোট oxygen-এর পরিমাণ। এটি K2Cr2O7 ও H2SO4 দ্বারা নির্ণয় করা হয়। সাধারণত COD > BOD।"
+},
+{
+"TopicName": "TDS",
+"Explanation": "TDS বা total dissolved solids হলো পানিতে দ্রবীভূত মোট খনিজ কণার পরিমাণ। WHO অনুমোদিত সর্বোচ্চ সীমা প্রায় 500 ppm।"
+},
+{
+"TopicName": "Lewis Acid",
+"Explanation": "Lewis acid হলো এমন পদার্থ, যা বিক্রিয়ার সময় অন্য পদার্থ থেকে এক জোড়া electron গ্রহণ করতে পারে। উদাহরণ: BF3, AlCl3, FeCl3, H+ এবং Cu2+।"
+},
+{
+"TopicName": "Lewis Base",
+"Explanation": "Lewis base হলো এমন পদার্থ, যা অন্য পদার্থকে এক জোড়া মুক্তজোড় electron দান করতে পারে। উদাহরণ: H2O, NH3, OH- এবং CN-।"
+}
+]
+},
+{
+"Chapter": "জৈব রসায়ন",
+"Topic": [
+{
+"TopicName": "জৈব যৌগের শ্রেণীবিভাগ",
+"Explanation": "জৈব যৌগকে প্রধানত aliphatic ও aromatic যৌগে ভাগ করা হয়। Aliphatic যৌগ open chain বা alicyclic হতে পারে এবং aromatic যৌগ benzenoid বা hetero-aromatic হতে পারে।"
+},
+{
+"TopicName": "Aliphatic Compound",
+"Explanation": "Aliphatic compound হলো এমন জৈব যৌগ, যেগুলো open chain বা non-aromatic cyclic structure ধারণ করে। Open chain যৌগ saturated alkane অথবা unsaturated alkene ও alkyne হতে পারে। Alicyclic যৌগের উদাহরণ cyclopropane ও cyclohexane।"
+},
+{
+"TopicName": "Aromatic Compound",
+"Explanation": "Aromatic compound হলো এমন cyclic যৌগ, যেগুলো বিশেষ স্থিতিশীলতা ও delocalized π-electron ধারণ করে। Benzenoid aromatic যৌগের উদাহরণ benzene, naphthalene ও aniline। Hetero-aromatic যৌগের উদাহরণ pyridine, furan, thiophene ও pyrrole।"
+},
+{
+"TopicName": "IUPAC নামকরণের মূলনীতি",
+"Explanation": "IUPAC নামকরণে প্রথমে সবচেয়ে দীর্ঘ carbon chain নির্বাচন করা হয়। এরপর প্রধান functional group-কে সর্বনিম্ন সংখ্যা দিয়ে numbering করা হয় এবং substituent-গুলোর নাম alphabetical order-এ লেখা হয়।"
+},
+{
+"TopicName": "Functional Group Priority",
+"Explanation": "IUPAC নামকরণে functional group-এর অগ্রাধিকার গুরুত্বপূর্ণ। সাধারণ ক্রম: -COOH > -SO3H > -COOR > -COCl > -CONH2 > -CN > -CHO > -CO- > -OH > -NH2 > double bond > triple bond > alkyl group > halogen।"
+},
+{
+"TopicName": "Alphabetical Order Rule",
+"Explanation": "একাধিক substituent থাকলে তাদের নাম ইংরেজি বর্ণমালার ক্রম অনুযায়ী লেখা হয়। যেমন ethyl আগে এবং methyl পরে লেখা হয়।"
+},
+{
+"TopicName": "Structural Isomerism",
+"Explanation": "যেসব যৌগের molecular formula একই কিন্তু structural formula ভিন্ন, তাদের structural isomer বলে। এর মধ্যে chain isomerism, position isomerism, functional group isomerism, metamerism ও tautomerism অন্তর্ভুক্ত।"
+},
+{
+"TopicName": "Chain Isomerism",
+"Explanation": "Carbon chain-এর কাঠামো ভিন্ন হলে chain isomerism দেখা যায়। উদাহরণ: n-butane ও isobutane। এদের molecular formula একই হলেও carbon skeleton ভিন্ন।"
+},
+{
+"TopicName": "Position Isomerism",
+"Explanation": "Double bond, triple bond বা functional group-এর অবস্থান পরিবর্তনের কারণে position isomerism ঘটে। উদাহরণ: propan-1-ol ও propan-2-ol।"
+},
+{
+"TopicName": "Functional Group Isomerism",
+"Explanation": "Molecular formula একই কিন্তু functional group ভিন্ন হলে functional group isomerism হয়। যেমন alcohol ও ether-এর সাধারণ সংকেত CnH2n+2O, আবার aldehyde ও ketone-এর সাধারণ সংকেত CnH2nO।"
+},
+{
+"TopicName": "Metamerism",
+"Explanation": "দ্বিযোজী functional group যেমন -O-, -CO-, -NH- এর দুই পাশে carbon সংখ্যার অসম বণ্টনের কারণে metamerism দেখা যায়। উদাহরণ: diethyl ether ও methyl propyl ether।"
+},
+{
+"TopicName": "Tautomerism",
+"Explanation": "একটি functional group থেকে স্বতঃস্ফূর্তভাবে অন্য functional group-এ রূপান্তর এবং তাদের মধ্যে সাম্যাবস্থা বজায় থাকাকে tautomerism বলে। Keto-enol tautomerism এর একটি গুরুত্বপূর্ণ উদাহরণ। যেমন CH3COCH3 ⇌ CH3C(OH)=CH2।"
+},
+{
+"TopicName": "Stereoisomerism",
+"Explanation": "যেসব যৌগের molecular formula ও structural formula একই, কিন্তু ত্রিমাত্রিক বিন্যাস ভিন্ন, তাদের stereoisomer বলে। এর প্রধান দুই ধরন হলো geometrical isomerism ও optical isomerism।"
+},
+{
+"TopicName": "Geometrical Isomerism",
+"Explanation": "C=C double bond বা restricted rotation-এর কারণে একই group ভিন্ন পাশে বা একই পাশে অবস্থান করলে geometrical isomerism দেখা যায়। এটি cis-trans isomerism নামেও পরিচিত।"
+},
+{
+"TopicName": "Cis Isomer",
+"Explanation": "যখন একই ধরনের দুটি group double bond-এর একই পাশে থাকে, তখন তাকে cis isomer বলে। Cis isomer-এর dipole moment সাধারণত μ ≠ 0 হয়, melting point কম কিন্তু boiling point তুলনামূলক বেশি হয়।"
+},
+{
+"TopicName": "Trans Isomer",
+"Explanation": "যখন একই ধরনের দুটি group double bond-এর বিপরীত পাশে থাকে, তখন তাকে trans isomer বলে। Trans isomer সাধারণত symmetry-এর কারণে dipole moment প্রায় 0 দেখায় এবং melting point বেশি হয়।"
+},
+{
+"TopicName": "Optical Isomerism",
+"Explanation": "যেসব যৌগ plane polarized light-কে ডান বা বাম দিকে ঘোরাতে পারে, তাদের optical active compound বলে। Chiral carbon থাকলে optical isomerism দেখা যায়।"
+},
+{
+"TopicName": "Chiral Carbon",
+"Explanation": "যে carbon atom-এর চারটি valency-তে চারটি ভিন্ন group যুক্ত থাকে, তাকে chiral carbon বলে। Chiral carbon থাকার কারণে অণু non-superimposable mirror image তৈরি করতে পারে।"
+},
+{
+"TopicName": "Enantiomer",
+"Explanation": "দুটি optical isomer যারা একে অপরের mirror image কিন্তু superimposable নয়, তাদের enantiomer বলে। এরা plane polarized light-কে সমান কোণে বিপরীত দিকে ঘোরায়। একটি d-form এবং অন্যটি l-form হতে পারে।"
+},
+{
+"TopicName": "Racemic Mixture",
+"Explanation": "d-form ও l-form-এর সমমোলার mixture-কে racemic mixture বলে। একটির optical rotation অন্যটির দ্বারা cancel হয়ে যায়, তাই racemic mixture optically inactive হয়। এটি external compensation-এর উদাহরণ।"
+},
+{
+"TopicName": "Meso Compound",
+"Explanation": "Meso compound-এ chiral carbon থাকলেও plane of symmetry থাকার কারণে অণুর এক অংশের optical rotation অন্য অংশ দ্বারা cancel হয়। তাই meso compound optically inactive হয়। এটি internal compensation-এর উদাহরণ।"
+},
+{
+"TopicName": "Carbocation",
+"Explanation": "ধনাত্মক charge যুক্ত carbon species-কে carbocation বা carbonium ion বলে। এর stability order হলো 3° > 2° > 1° > CH3+। +I effect ও hyperconjugation-এর কারণে 3° carbocation সবচেয়ে stable।"
+},
+{
+"TopicName": "Carbanion",
+"Explanation": "ঋণাত্মক charge যুক্ত carbon species-কে carbanion বলে। এর stability order হলো CH3- > 1° > 2° > 3°। Alkyl group electron donating হওয়ায় বেশি substituted carbanion কম stable হয়।"
+},
+{
+"TopicName": "Free Radical",
+"Explanation": "Bond-এর homolytic fission-এর ফলে unpaired electron যুক্ত অত্যন্ত reactive species তৈরি হয়, তাকে free radical বলে। সাধারণত UV light-এর উপস্থিতিতে free radical তৈরি হয়। এর stability order হলো 3° > 2° > 1° > CH3·।"
+},
+{
+"TopicName": "SN1 Reaction",
+"Explanation": "SN1 হলো substitution nucleophilic unimolecular reaction। প্রথম ধাপে alkyl halide ধীরে ভেঙে carbocation তৈরি করে এবং দ্বিতীয় ধাপে nucleophile দ্রুত carbocation-কে attack করে। এটি first order reaction।"
+},
+{
+"TopicName": "SN1 Reaction-এর বৈশিষ্ট্য",
+"Explanation": "SN1 reaction-এ 3° alkyl halide সবচেয়ে ভালোভাবে reaction দেয়, কারণ 3° carbocation সবচেয়ে stable। এই reaction-এ racemic mixture তৈরি হতে পারে।"
+},
+{
+"TopicName": "SN2 Reaction",
+"Explanation": "SN2 হলো substitution nucleophilic bimolecular reaction। এতে nucleophile পেছন দিক থেকে একই ধাপে attack করে এবং leaving group বের হয়ে যায়। মাঝখানে high energy transition state তৈরি হয়।"
+},
+{
+"TopicName": "SN2 Reaction-এর বৈশিষ্ট্য",
+"Explanation": "SN2 reaction দ্বিতীয় ক্রমের reaction এবং 1° alkyl halide সবচেয়ে ভালোভাবে দেয়। এতে configuration-এর সম্পূর্ণ inversion ঘটে, যাকে Walden inversion বলে।"
+},
+{
+"TopicName": "Alkane প্রস্তুতি: Decarboxylation",
+"Explanation": "Fatty acid-এর sodium salt-কে soda lime বা NaOH + CaO সহ উত্তপ্ত করলে এক carbon কম alkane তৈরি হয়। সাধারণ সমীকরণ: R-COONa + NaOH → R-H + Na2CO3।"
+},
+{
+"TopicName": "Wurtz Reaction",
+"Explanation": "শুষ্ক ether-এ alkyl halide-কে sodium metal-এর সঙ্গে বিক্রিয়া করালে higher symmetrical alkane পাওয়া যায়। সমীকরণ: 2R-X + 2Na → R-R + 2NaX।"
+},
+{
+"TopicName": "Markovnikov Rule",
+"Explanation": "অসমমিত alkene-এ HX যোগ হলে hydrogen বেশি hydrogen যুক্ত carbon-এ যায় এবং halide বা negative part কম hydrogen যুক্ত carbon-এ যুক্ত হয়। এটিই Markovnikov rule।"
+},
+{
+"TopicName": "Anti-Markovnikov Rule",
+"Explanation": "Organic peroxide-এর উপস্থিতিতে HBr alkene-এ যোগ হলে Br বেশি hydrogen যুক্ত carbon-এ যায়। এটিকে anti-Markovnikov বা Kharasch peroxide effect বলে। এটি শুধু HBr-এর ক্ষেত্রে প্রযোজ্য, HCl বা HI-এর ক্ষেত্রে নয়।"
+},
+{
+"TopicName": "Baeyer Test",
+"Explanation": "Unsaturation পরীক্ষা করতে alkene-এ alkaline KMnO4 বা Baeyer reagent যোগ করলে গোলাপী রং নষ্ট হয় এবং glycol বা diol তৈরি হয়। তাই Baeyer test alkene বা unsaturated compound শনাক্তকরণে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Ozonolysis",
+"Explanation": "Ozonolysis-এ alkene-এর double bond ভেঙে দুই পাশে carbonyl compound তৈরি হয়। শর্টকাট: double bond ভেঙে দুই carbon-এ =O বসাতে হয়। যেমন CH3CH=CH2 ozonolysis করলে CH3CHO ও HCHO পাওয়া যায়।"
+},
+{
+"TopicName": "Alkyne-1-এর অম্লধর্মিতা",
+"Explanation": "Terminal alkyne বা alkyne-1 এ sp hybridized carbon থাকে, যেখানে s-character 50%। তাই carbon-এর electronegativity বেশি হয় এবং C-H bond থেকে H+ সহজে অপসারিত হতে পারে।"
+},
+{
+"TopicName": "Alkyne-1 শনাক্তকরণ",
+"Explanation": "Alkyne-1 ammoniacal silver nitrate বা [Ag(NH3)2]OH-এর সঙ্গে বিক্রিয়া করে silver acetylide-এর সাদা অধঃক্ষেপ দেয়। কিন্তু alkyne-2 এ acidic hydrogen না থাকায় এই পরীক্ষা দেয় না।"
+},
+{
+"TopicName": "Huckel Rule",
+"Explanation": "কোনো cyclic, planar, conjugated compound-এ যদি (4n+2) সংখ্যক π-electron থাকে, তবে সেটি aromatic হয়। এটি Huckel rule নামে পরিচিত।"
+},
+{
+"TopicName": "Benzene-এর Aromaticity",
+"Explanation": "Benzene-এ 3টি π bond থাকে, অর্থাৎ 6টি π electron আছে। 4n+2 = 6 হলে n = 1 হয়। তাই benzene aromatic compound।"
+},
+{
+"TopicName": "Naphthalene-এর Aromaticity",
+"Explanation": "Naphthalene-এ 5টি π bond থাকে, অর্থাৎ 10টি π electron আছে। 4n+2 = 10 হলে n = 2 হয়। তাই naphthalene aromatic compound।"
+},
+{
+"TopicName": "Hetero-aromatic Compound",
+"Explanation": "Pyridine, furan, thiophene ও pyrrole hetero-aromatic compound। এদের ring-এ N, O বা S থাকে এবং delocalized π-electron system aromatic stability দেয়।"
+},
+{
+"TopicName": "Benzene-এর Electrophilic Substitution",
+"Explanation": "Benzene সাধারণত electrophilic substitution reaction দেয়। কারণ benzene ring aromatic stability ধরে রাখতে addition-এর পরিবর্তে substitution করে।"
+},
+{
+"TopicName": "Benzene Halogenation",
+"Explanation": "Anhydrous AlCl3 বা FeCl3-এর উপস্থিতিতে halogen থেকে halogenium ion যেমন Cl+ তৈরি হয়। এই electrophile benzene ring attack করে chlorobenzene তৈরি করতে পারে।"
+},
+{
+"TopicName": "Friedel-Crafts Acylation",
+"Explanation": "Benzene acetyl chloride বা CH3COCl এবং anhydrous AlCl3-এর সঙ্গে বিক্রিয়া করে acetophenone তৈরি করে। এটি Friedel-Crafts acylation reaction।"
+},
+{
+"TopicName": "Ortho-para Director",
+"Explanation": "যেসব group benzene ring-এ electron density বাড়ায় এবং incoming electrophile-কে ortho ও para position-এ নির্দেশ করে, তাদের ortho-para director বলে। উদাহরণ: -OH, -NH2, -OCH3।"
+},
+{
+"TopicName": "Meta Director",
+"Explanation": "যেসব group benzene ring থেকে electron withdraw করে এবং meta position-এ electrophile প্রবেশ করায়, তাদের meta director বলে। উদাহরণ: -NO2, -COOH, -CHO, -CN।"
+},
+{
+"TopicName": "Wurtz-Fittig Reaction",
+"Explanation": "Aryl halide, alkyl halide ও sodium metal শুষ্ক ether-এ বিক্রিয়া করে alkyl benzene তৈরি করে। উদাহরণ: C6H5Cl + 2Na + CH3Cl → C6H5CH3 + 2NaCl।"
+},
+{
+"TopicName": "Carbylamine Test",
+"Explanation": "Chloroform, primary amine এবং alcoholic KOH একসঙ্গে উত্তপ্ত করলে তীব্র দুর্গন্ধযুক্ত isocyanide তৈরি হয়। Aniline-এর ক্ষেত্রে phenyl isocyanide বা C6H5NC তৈরি হয়। এটি chloroform ও primary amine শনাক্তকরণে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Phenol-এর অম্লধর্মিতা",
+"Explanation": "Phenol resonance stabilized phenoxide ion তৈরি করতে পারে, তাই এটি H+ দান করে অম্লধর্ম দেখায়। তবে phenol carboxylic acid-এর চেয়ে দুর্বল acid এবং NaHCO3-এর সঙ্গে CO2 মুক্ত করে না।"
+},
+{
+"TopicName": "Phenol-এর FeCl3 Test",
+"Explanation": "Phenol-এর জলীয় দ্রবণে সদ্য প্রস্তুত neutral FeCl3 যোগ করলে violet বা বেগুনি রঙের complex তৈরি হয়। এটি phenol শনাক্তকরণের গুরুত্বপূর্ণ পরীক্ষা।"
+},
+{
+"TopicName": "Phenol-এর Bromine Water Test",
+"Explanation": "Phenol-এ bromine water যোগ করলে 2,4,6-tribromophenol-এর সাদা বা হালকা হলুদ অধঃক্ষেপ তৈরি হয়।"
+},
+{
+"TopicName": "Kolbe Reaction",
+"Explanation": "Phenol থেকে sodium phenoxide তৈরি করে CO2 সহ 125°C এবং 4-7 atm চাপে উত্তপ্ত করলে salicylic acid তৈরি হয়। Salicylic acid aspirin তৈরির কাঁচামাল।"
+},
+{
+"TopicName": "Reimer-Tiemann Reaction",
+"Explanation": "Phenol-কে chloroform ও NaOH সহ প্রায় 60°C তাপমাত্রায় উত্তপ্ত করলে salicylaldehyde তৈরি হয়। এটি phenol-এর গুরুত্বপূর্ণ formylation reaction।"
+},
+{
+"TopicName": "Carbonyl Compound",
+"Explanation": "Aldehyde ও ketone-এ carbonyl group থাকে। Carbonyl oxygen বেশি electronegative হওয়ায় carbonyl carbon আংশিক ধনাত্মক হয়, ফলে nucleophile carbonyl carbon attack করে।"
+},
+{
+"TopicName": "Nucleophilic Addition",
+"Explanation": "Carbonyl compound-এ nucleophile প্রথমে δ+ carbonyl carbon-কে attack করে এবং পরে protonation হয়ে addition product তৈরি হয়। Aldehyde ও ketone-এর প্রধান reaction হলো nucleophilic addition।"
+},
+{
+"TopicName": "Iodoform Test",
+"Explanation": "যেসব compound-এ methyl ketone group CH3CO- আছে বা oxidation-এর পর এই group তৈরি করতে পারে, তারা I2 ও NaOH-এর সঙ্গে iodoform test দেয়। এতে CHI3-এর হলুদ crystal তৈরি হয়। উদাহরণ: ethanol ও propanone-2।"
+},
+{
+"TopicName": "Esterification",
+"Explanation": "Carboxylic acid ও alcohol গাঢ় H2SO4-এর উপস্থিতিতে বিক্রিয়া করে মিষ্টি গন্ধযুক্ত ester তৈরি করে। সাধারণ ester-এর সংকেত RCOOR'।"
+},
+{
+"TopicName": "Amine-এর ক্ষারধর্মী ক্রম",
+"Explanation": "জলীয় দ্রবণে methyl amine-গুলোর basic strength-এর ক্রম: (CH3)2NH > CH3NH2 > (CH3)3N > NH3। Solvation ও +I effect-এর কারণে এই ক্রম দেখা যায়।"
+},
+{
+"TopicName": "Diazotization",
+"Explanation": "Aniline-কে 0°C-5°C তাপমাত্রায় NaNO2 ও HCl-এর সঙ্গে বিক্রিয়া করালে benzene diazonium chloride তৈরি হয়। এটি aromatic synthesis-এর গুরুত্বপূর্ণ intermediate।"
+},
+{
+"TopicName": "Benzene Diazonium Chloride",
+"Explanation": "Benzene diazonium chloride থেকে Sandmeyer reaction-এর মাধ্যমে chlorobenzene, cyanobenzene ইত্যাদি aromatic compound তৈরি করা যায়। তাই এটি aromatic chemistry-তে গুরুত্বপূর্ণ।"
+},
+{
+"TopicName": "Nylon-6,6",
+"Explanation": "Nylon-6,6 হলো hexamethylene diamine ও adipic acid-এর condensation polymer। এটি synthetic fibre হিসেবে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Teflon",
+"Explanation": "Teflon বা PTFE হলো tetrafluoroethylene-এর addition polymer। এটি non-stick pan coating এবং chemically resistant material হিসেবে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "DNA ও RNA",
+"Explanation": "DNA ও RNA হলো nucleotide-এর polymer। DNA-তে thymine থাকে, আর RNA-তে thymine-এর পরিবর্তে uracil থাকে।"
+}
+]
+},
+{
+"Chapter": "পরিমাণগত রসায়ন",
+"Topic": [
+{
+"TopicName": "ঘনমাত্রা",
+"Explanation": "দ্রবণে দ্রবীভূত দ্রবের পরিমাণকে ঘনমাত্রা বলে। পরিমাণগত রসায়নে molarity, molality, mole fraction, ppm, ppb ইত্যাদি একক ব্যবহার করে ঘনমাত্রা প্রকাশ করা হয়।"
+},
+{
+"TopicName": "Molarity",
+"Explanation": "নির্দিষ্ট তাপমাত্রায় 1 liter দ্রবণে দ্রবীভূত দ্রবের mole সংখ্যাকে molarity বলে। একে M বা S দ্বারা প্রকাশ করা হয়। একক mol/L বা M।"
+},
+{
+"TopicName": "Molality",
+"Explanation": "1000 g বা 1 kg দ্রাবকে দ্রবীভূত দ্রবের mole সংখ্যাকে molality বলে। একে m দ্বারা প্রকাশ করা হয়। Molality তাপমাত্রার ওপর নির্ভর করে না। একক mol/kg।"
+},
+{
+"TopicName": "Mole Fraction",
+"Explanation": "কোনো মিশ্রণে কোনো উপাদানের mole সংখ্যা এবং মিশ্রণের মোট mole সংখ্যার অনুপাতকে mole fraction বলে। একে X দ্বারা প্রকাশ করা হয়। মিশ্রণের সব উপাদানের mole fraction-এর যোগফল সর্বদা 1।"
+},
+{
+"TopicName": "ppm",
+"Explanation": "ppm বা parts per million খুব dilute দ্রবণের ঘনমাত্রা প্রকাশে ব্যবহৃত হয়। সূত্র: ppm = [দ্রবের ভর / দ্রবণের ভর বা আয়তন] × 10^6। জলীয় দ্রবণের ক্ষেত্রে ppm প্রায় mg/L হিসেবে ধরা যায়।"
+},
+{
+"TopicName": "ppb",
+"Explanation": "ppb বা parts per billion আরও কম ঘনমাত্রা প্রকাশে ব্যবহৃত হয়। সূত্র: ppb = ppm × 10^3। জলীয় দ্রবণের ক্ষেত্রে ppb সাধারণত µg/L হিসেবে প্রকাশ করা হয়।"
+},
+{
+"TopicName": "শতকরা ঘনমাত্রা থেকে Molarity",
+"Explanation": "শতকরা ঘনমাত্রা থেকে molarity নির্ণয়ের সূত্র: S = (% × 10) / M। এখানে % হলো শতকরা ঘনমাত্রা এবং M হলো দ্রবের আণবিক ভর।"
+},
+{
+"TopicName": "লঘুকরণ সমীকরণ",
+"Explanation": "কোনো দ্রবণে পানি যোগ করলে দ্রবণের আয়তন বাড়ে কিন্তু দ্রবের mole সংখ্যা অপরিবর্তিত থাকে। তাই dilution equation হলো V1S1 = V2S2। এখানে V1 ও S1 হলো প্রাথমিক আয়তন ও ঘনমাত্রা, V2 ও S2 হলো চূড়ান্ত আয়তন ও ঘনমাত্রা।"
+},
+{
+"TopicName": "অম্ল-ক্ষার প্রশমন বিক্রিয়া",
+"Explanation": "অম্ল ও ক্ষার বিক্রিয়া করে লবণ ও পানি তৈরি করলে তাকে প্রশমন বিক্রিয়া বলে। পরিমাণগত বিশ্লেষণে acid-base neutralization ব্যবহার করে pH ও অবশিষ্ট আয়ন নির্ণয় করা হয়।"
+},
+{
+"TopicName": "মিশ্রণের প্রকৃতি নির্ণয়",
+"Explanation": "যদি Va আয়তনের Sa ঘনমাত্রার acid এবং Vb আয়তনের Sb ঘনমাত্রার base মেশানো হয়, তবে অবশিষ্ট আয়ন সংখ্যা n = (Va × Sa × ea) - (Vb × Sb × eb)। এখানে ea ও eb হলো acid ও base-এর তুল্য সংখ্যা।"
+},
+{
+"TopicName": "অম্লীয় মিশ্রণের pH",
+"Explanation": "যদি n-এর মান ধনাত্মক হয়, তবে acid অতিরিক্ত থাকে এবং মিশ্রণটি অম্লীয় হয়। তখন অবশিষ্ট [H+] = n/(Va + Vb)। এরপর pH = -log[H+] সূত্রে pH নির্ণয় করা হয়।"
+},
+{
+"TopicName": "ক্ষারীয় মিশ্রণের pH",
+"Explanation": "যদি n-এর মান ঋণাত্মক হয়, তবে base অতিরিক্ত থাকে এবং মিশ্রণটি ক্ষারীয় হয়। তখন অবশিষ্ট [OH-] = |n|/(Va + Vb)। এরপর pOH = -log[OH-] এবং pH = 14 - pOH।"
+},
+{
+"TopicName": "জারণ-বিজারণ Titration",
+"Explanation": "যে titration-এ electron আদান-প্রদানের মাধ্যমে oxidation ও reduction ঘটে, তাকে redox titration বলে। KMnO4 ও FeSO4-এর titration একটি গুরুত্বপূর্ণ redox titration।"
+},
+{
+"TopicName": "অম্লীয় মাধ্যমে KMnO4 ও FeSO4 Titration",
+"Explanation": "অম্লীয় মাধ্যমে KMnO4 জারক হিসেবে কাজ করে এবং FeSO4-এর Fe2+ ion বিজারক হিসেবে কাজ করে। Fe2+ oxidized হয়ে Fe3+ হয় এবং MnO4- reduced হয়ে Mn2+ হয়।"
+},
+{
+"TopicName": "Fe2+ এর জারণ অর্ধ-বিক্রিয়া",
+"Explanation": "Fe2+ ion electron ত্যাগ করে Fe3+ ion-এ পরিণত হয়। অর্ধ-বিক্রিয়া: Fe2+ → Fe3+ + e-। পূর্ণ সমীকরণে electron সংখ্যা মিলানোর জন্য এই অর্ধ-বিক্রিয়াকে 5 দ্বারা গুণ করা হয়।"
+},
+{
+"TopicName": "MnO4- এর বিজারণ অর্ধ-বিক্রিয়া",
+"Explanation": "অম্লীয় মাধ্যমে MnO4- ion 5টি electron গ্রহণ করে Mn2+ ion-এ পরিণত হয়। অর্ধ-বিক্রিয়া: MnO4- + 8H+ + 5e- → Mn2+ + 4H2O।"
+},
+{
+"TopicName": "KMnO4 ও FeSO4-এর পূর্ণ আয়নিক সমীকরণ",
+"Explanation": "অম্লীয় মাধ্যমে KMnO4 ও FeSO4 titration-এর পূর্ণ আয়নিক সমীকরণ: MnO4- + 5Fe2+ + 8H+ → Mn2+ + 5Fe3+ + 4H2O।"
+},
+{
+"TopicName": "KMnO4 ও FeSO4-এর আণবিক সমীকরণ",
+"Explanation": "অম্লীয় মাধ্যমে KMnO4 ও FeSO4-এর আণবিক সমীকরণ: 2KMnO4 + 10FeSO4 + 8H2SO4 → 2MnSO4 + 5Fe2(SO4)3 + K2SO4 + 8H2O।"
+},
+{
+"TopicName": "Redox Titration-এর Master Equation",
+"Explanation": "Redox titration-এর হিসাবের জন্য master equation হলো: (Vজারক × Mজারক) / eজারক = (Vবিজারক × Mবিজারক) / eবিজারক। এখানে e হলো electron পরিবর্তনের সংখ্যা বা equivalent factor।"
+}
+]
+},
+{
+"Chapter": "তড়িৎ রসায়ন",
+"Topic": [
+{
+"TopicName": "Faraday-এর সূত্র",
+"Explanation": "তড়িৎ বিশ্লেষণে electrode-এ জমা হওয়া বা মুক্ত হওয়া পদার্থের ভর প্রবাহিত তড়িৎ আধানের সমানুপাতিক। Faraday-এর প্রথম সূত্র অনুযায়ী W = ZIt। এখানে W হলো জমা হওয়া পদার্থের ভর, I হলো current, t হলো সময় এবং Z হলো তড়িৎ রাসায়নিক তুল্যাঙ্ক।"
+},
+{
+"TopicName": "তড়িৎ রাসায়নিক তুল্যাঙ্ক",
+"Explanation": "1 coulomb আধান প্রবাহিত হলে কোনো পদার্থের যত gram জমা হয়, তাকে তড়িৎ রাসায়নিক তুল্যাঙ্ক বা electrochemical equivalent বলে। সূত্র: Z = M/(e × 96500)। এখানে M হলো পারমাণবিক ভর এবং e হলো যোজনী।"
+},
+{
+"TopicName": "Electrolysis",
+"Explanation": "তড়িৎ বিশ্লেষণ বা electrolysis হলো এমন প্রক্রিয়া, যেখানে electric current প্রবাহিত করে electrolyte-এর রাসায়নিক পরিবর্তন ঘটানো হয়। এতে cathode-এ reduction এবং anode-এ oxidation ঘটে।"
+},
+{
+"TopicName": "তড়িৎ বিশ্লেষণে উৎপাদ নির্ণয়ের নিয়ম",
+"Explanation": "জলীয় দ্রবণে একাধিক cation বা anion থাকলে reactivity series-এ যে ion নিচে থাকে, সেটি আগে discharge বা মুক্ত হয়। তাই electrode product নির্ণয়ের সময় ion-এর discharge tendency বিবেচনা করতে হয়।"
+},
+{
+"TopicName": "Cation Discharge Series",
+"Explanation": "জলীয় দ্রবণে cation discharge series হলো: Li+ < K+ < Na+ < Mg2+ < Al3+ < Zn2+ < Fe2+ < H+ < Cu2+ < Ag+। এই series-এ নিচের দিকে থাকা ion আগে cathode-এ discharge হয়।"
+},
+{
+"TopicName": "Anion Discharge Series",
+"Explanation": "জলীয় দ্রবণে anion discharge series হলো: SO4^2- < NO3- < Cl- < Br- < I- < OH-। এই series-এ নিচের দিকে থাকা ion আগে anode-এ discharge হয়।"
+},
+{
+"TopicName": "NaCl-এর জলীয় দ্রবণের Electrolysis",
+"Explanation": "NaCl-এর জলীয় দ্রবণে cathode-এ Na+ ও H+ থাকে। যেহেতু H+ cation series-এ Na+-এর নিচে অবস্থিত, তাই cathode-এ H+ আগে discharge হয়ে H2 gas তৈরি করে।"
+},
+{
+"TopicName": "Galvanic Cell",
+"Explanation": "Galvanic cell হলো এমন electrochemical cell, যেখানে স্বতঃস্ফূর্ত redox reaction-এর রাসায়নিক শক্তি সরাসরি electrical energy-তে রূপান্তরিত হয়। এতে anode-এ oxidation এবং cathode-এ reduction ঘটে।"
+},
+{
+"TopicName": "প্রমাণ কোষ বিভব",
+"Explanation": "Standard cell potential বা প্রমাণ কোষ বিভব হলো standard condition-এ cell-এর মোট বিভব। সূত্র: E°cell = E°anode(oxidation) + E°cathode(reduction)।"
+},
+{
+"TopicName": "Reduction Potential দিয়ে E°cell নির্ণয়",
+"Explanation": "যদি প্রশ্নে শুধু reduction potential দেওয়া থাকে, তবে E°cell = E°cathode(reduction) - E°anode(reduction)। Cathode-এ reduction potential বেশি হয় এবং anode-এ oxidation ঘটে।"
+},
+{
+"TopicName": "Nernst Equation",
+"Explanation": "Nernst equation cell potential-এর ওপর ion concentration-এর প্রভাব প্রকাশ করে। 25°C তাপমাত্রায় সূত্র: Ecell = E°cell - (0.0592/n) log Q। এখানে n হলো electron number এবং Q হলো reaction quotient।"
+},
+{
+"TopicName": "Nernst Equation-এর ঘনমাত্রা রূপ",
+"Explanation": "সাধারণ metal ion cell-এর ক্ষেত্রে 25°C তাপমাত্রায় Ecell = E°cell - (0.0592/n) log{[anode ion concentration]^coefficient / [cathode ion concentration]^coefficient}।"
+},
+{
+"TopicName": "Cell Reaction-এর স্বতঃস্ফূর্ততা",
+"Explanation": "Cell reaction-এর Gibbs free energy পরিবর্তন ΔG = -nFEcell। যদি Ecell ধনাত্মক হয়, তবে ΔG ঋণাত্মক হয় এবং বিক্রিয়াটি স্বতঃস্ফূর্তভাবে ঘটে।"
+},
+{
+"TopicName": "ধাতব পাত্রে দ্রবণ রাখা যাবে কি না",
+"Explanation": "যদি কোনো ধাতব পাত্র ও দ্রবণের মধ্যে cell potential Ecell ধনাত্মক হয়, তবে reaction স্বতঃস্ফূর্ত হবে। ফলে ধাতু ক্ষয় হতে পারে বা পাত্র ফুটো হতে পারে। তাই ঐ ধাতব পাত্রে সেই দ্রবণ রাখা যাবে না।"
+},
+{
+"TopicName": "Commercial Cell",
+"Explanation": "Commercial cell হলো এমন electrochemical cell, যা ব্যবহারিকভাবে বিদ্যুৎ সরবরাহের জন্য তৈরি করা হয়। যেমন lead-acid storage battery, lithium ion battery এবং fuel cell।"
+},
+{
+"TopicName": "Lead-acid Storage Battery",
+"Explanation": "Lead-acid storage battery-তে anode হিসেবে Pb, cathode হিসেবে PbO2 এবং electrolyte হিসেবে 30-38% গাঢ় H2SO4 ব্যবহৃত হয়। Electrolyte-এর আপেক্ষিক গুরুত্ব সাধারণত 1.2-1.3।"
+},
+{
+"TopicName": "Lead-acid Battery-এর Discharge",
+"Explanation": "Lead-acid battery discharge হওয়ার সময় anode ও cathode উভয় electrode-এ PbSO4 জমা হয়। এতে sulfuric acid-এর ঘনমাত্রা কমে যায় এবং battery-এর voltage কমে।"
+},
+{
+"TopicName": "Lithium Ion Battery",
+"Explanation": "Lithium ion battery-তে anode হিসেবে graphite-lithium বা LiC6 এবং cathode হিসেবে lithium cobalt oxide বা LiCoO2 ব্যবহৃত হয়। আধুনিক mobile phone, laptop ও portable device-এ এটি বহুল ব্যবহৃত।"
+},
+{
+"TopicName": "Hydrogen-Oxygen Fuel Cell",
+"Explanation": "H2-O2 fuel cell হলো একটি galvanic cell, যেখানে hydrogen ও oxygen-এর রাসায়নিক শক্তি সরাসরি electrical energy-তে রূপান্তরিত হয়। এতে fuel হিসেবে H2 এবং oxidant হিসেবে O2 ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Fuel Cell-এর সুবিধা",
+"Explanation": "Hydrogen-oxygen fuel cell-এর দক্ষতা প্রায় 70% এবং এর একমাত্র উপজাত হলো বিশুদ্ধ পানি বা H2O। তাই এটি পরিবেশবান্ধব শক্তির উৎস। Apollo spacecraft-এ fuel cell শক্তির উৎস হিসেবে ব্যবহৃত হয়েছিল।"
+}
+]
+},
+{
+"Chapter": "অর্থনৈতিক রসায়ন",
+"Topic": [
+{
+"TopicName": "ইউরিয়া সার শিল্প",
+"Explanation": "ইউরিয়া সার শিল্পে প্রধান কাঁচামাল হলো প্রাকৃতিক গ্যাস বা methane, বায়ু এবং পানি। Methane থেকে steam reforming প্রক্রিয়ায় H2 এবং বায়ু থেকে N2 সংগ্রহ করে প্রথমে Haber process-এ ammonia তৈরি করা হয়।"
+},
+{
+"TopicName": "Ammonia উৎপাদন",
+"Explanation": "Haber process-এ nitrogen ও hydrogen বিক্রিয়া করে ammonia তৈরি করে। সমীকরণ: N2(g) + 3H2(g) ⇌ 2NH3(g)। উৎপন্ন ammonia পরে urea তৈরির প্রধান কাঁচামাল হিসেবে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Urea প্রস্তুতি",
+"Explanation": "Ammonia ও carbon dioxide-কে প্রায় 180°C তাপমাত্রা ও 200 atm চাপে বিক্রিয়া করালে প্রথমে ammonium carbamate তৈরি হয়। পরে ammonium carbamate পানি হারিয়ে urea তৈরি করে। সমীকরণ: 2NH3 + CO2 → NH2COONH4 → NH2CONH2 + H2O।"
+},
+{
+"TopicName": "Glass Industry",
+"Explanation": "Glass industry-তে কাঁচ তৈরির জন্য প্রধান কাঁচামাল হলো silica বা sand বা SiO2, soda ash বা Na2CO3, limestone বা CaCO3 এবং cullet বা ভাঙা কাচের টুকরা। Cullet গলনাঙ্ক কমাতে সাহায্য করে।"
+},
+{
+"TopicName": "কাচ প্রস্তুতির বিক্রিয়া",
+"Explanation": "Soda ash, limestone ও silica উচ্চ তাপে বিক্রিয়া করে soda-lime glass তৈরি করে। সমীকরণ: Na2CO3 + CaCO3 + 6SiO2 → Na2O·CaO·6SiO2 + 2CO2। এই বিক্রিয়া প্রায় 1400°C তাপমাত্রায় ঘটে।"
+},
+{
+"TopicName": "Portland Cement Industry",
+"Explanation": "Portland cement তৈরির প্রধান কাঁচামাল হলো calcareous material বা চুনাপাথর, argillaceous material বা কাদামাটি জাতীয় পদার্থ এবং gypsum। কাদামাটিতে silica, alumina ও iron oxide থাকে।"
+},
+{
+"TopicName": "Gypsum-এর কাজ",
+"Explanation": "Cement clinker-এর সঙ্গে 2-3% gypsum যোগ করা হয়। Gypsum cement-এ পানি যোগ করলে সেটি যেন খুব দ্রুত জমে না যায় বা flash set না হয়, তা নিয়ন্ত্রণ করে। ফলে রাজমিস্ত্রিরা কাজ করার জন্য পর্যাপ্ত সময় পায়।"
+},
+{
+"TopicName": "চামড়া শিল্প",
+"Explanation": "চামড়া শিল্পে কাঁচা চামড়াকে পচনরোধী, নমনীয় ও ব্যবহারযোগ্য করতে tanning process ব্যবহার করা হয়। এই প্রক্রিয়ায় চামড়ার collagen protein-কে রাসায়নিকভাবে স্থায়ী করা হয়।"
+},
+{
+"TopicName": "Tanning",
+"Explanation": "কাঁচা চামড়ার collagen protein-কে রাসায়নিক পদার্থের সাহায্যে স্থায়ী, পচনরোধী ও টেকসই করার প্রক্রিয়াকে tanning বলে। Tanning-এর ফলে চামড়া দীর্ঘদিন সংরক্ষণযোগ্য ও ব্যবহারযোগ্য হয়।"
+},
+{
+"TopicName": "Chrome Tanning",
+"Explanation": "আধুনিক চামড়া শিল্পে chrome tanning সবচেয়ে বেশি ব্যবহৃত হয়। এতে basic chromium sulfate বা Cr(OH)SO4 ব্যবহার করা হয়। এটি protein chain-এর সঙ্গে cross-link তৈরি করে চামড়াকে নমনীয়, টেকসই ও তাপসহনশীল করে।"
+},
+{
+"TopicName": "চামড়া শিল্পের পরিবেশ দূষণ",
+"Explanation": "Tanning waste-এ chromium থাকে। Cr3+ জারিত হয়ে অত্যন্ত বিষাক্ত ও cancer সৃষ্টিকারী Cr6+ এ পরিণত হতে পারে। তাই tanning industry-এর বর্জ্য সরাসরি পরিবেশে ফেলা বিপজ্জনক।"
+},
+{
+"TopicName": "ETP",
+"Explanation": "ETP বা Effluent Treatment Plant হলো শিল্পকারখানার তরল বর্জ্য পরিশোধনের ব্যবস্থা। চামড়া শিল্পে chromium ও অন্যান্য ক্ষতিকর chemical দূর করার জন্য ETP ব্যবহার বাধ্যতামূলক।"
+},
+{
+"TopicName": "Ozonolysis Shortcut",
+"Explanation": "জৈব যৌগের ozonolysis-এ উৎপাদ দেখে মূল alkene বের করার শর্টকাট হলো: উৎপাদের carbonyl oxygen দুটি বাদ দিয়ে carbon দুটি double bond দিয়ে যুক্ত করে দিতে হবে। এতে মূল alkene পাওয়া যায়।"
+},
+{
+"TopicName": "তড়িৎ রসায়নে পাত্রের Math",
+"Explanation": "কোনো দ্রবণ ধাতব পাত্রে রাখা যাবে কি না নির্ণয় করতে পাত্রের ধাতুকে anode ধরে cell potential বের করতে হয়। যদি Ecell ধনাত্মক হয়, তবে বিক্রিয়া স্বতঃস্ফূর্তভাবে ঘটবে এবং পাত্র ক্ষয় হবে। তাই দ্রবণটি ওই পাত্রে রাখা যাবে না।"
+},
+{
+"TopicName": "আলোক সমাণু সংখ্যা",
+"Explanation": "কোনো যৌগে n সংখ্যক অসমান chiral carbon থাকলে তার optical isomer-এর সংখ্যা হয় 2^n। তবে meso compound থাকলে প্রকৃত optical isomer সংখ্যা কম হতে পারে।"
+}
+]
+}
+]

@@ -1,0 +1,869 @@
+[
+    {"Title": "উচ্চতর গণিত ২য় পত্র"},
+{
+"Chapter": "জটিল সংখ্যা",
+"Topic": [
+{
+"TopicName": "জটিল সংখ্যা",
+"Explanation": "বাস্তব সংখ্যার পাশাপাশি কাল্পনিক অংশ যুক্ত যে সংখ্যা পাওয়া যায়, তাকে জটিল সংখ্যা বলে। সাধারণ রূপ: z = x + iy। এখানে x হলো বাস্তব অংশ, y হলো কাল্পনিক অংশের সহগ এবং i = √-1।"
+},
+{
+"TopicName": "কাল্পনিক একক i",
+"Explanation": "কাল্পনিক একক i = √-1। তাই i^2 = -1, i^3 = -i এবং i^4 = 1। i-এর ঘাত প্রতি 4 ঘর পর পর repeat করে।"
+},
+{
+"TopicName": "Powers of i",
+"Explanation": "i-এর বড় power নির্ণয়ের জন্য power-কে 4 দ্বারা ভাগ করতে হয়। ভাগশেষ 0 হলে মান 1, ভাগশেষ 1 হলে i, ভাগশেষ 2 হলে -1 এবং ভাগশেষ 3 হলে -i।"
+},
+{
+"TopicName": "i-এর ধারার Shortcut",
+"Explanation": "i-এর পরপর চারটি ক্রমিক power-এর যোগফল সবসময় 0 হয়। অর্থাৎ i^n + i^(n+1) + i^(n+2) + i^(n+3) = 0।"
+},
+{
+"TopicName": "i^2026 Example",
+"Explanation": "2026-কে 4 দ্বারা ভাগ করলে ভাগশেষ 2 থাকে। তাই i^2026 = i^2 = -1।"
+},
+{
+"TopicName": "i^13 + i^14 + i^15 + i^16 Example",
+"Explanation": "13, 14, 15, 16 পরপর চারটি power। তাই i^13 + i^14 + i^15 + i^16 = 0। বিস্তারিতভাবে i + i^2 + i^3 + i^0 = i - 1 - i + 1 = 0।"
+},
+{
+"TopicName": "Argand Plane",
+"Explanation": "জটিল সংখ্যা z = x + iy-কে সমতলে (x, y) বিন্দু হিসেবে প্রকাশ করা যায়। এই সমতলকে Argand plane বলে।"
+},
+{
+"TopicName": "Real Axis ও Imaginary Axis",
+"Explanation": "Argand plane-এ অনুভূমিক অক্ষকে real axis এবং উল্লম্ব অক্ষকে imaginary axis বলা হয়। z = x + iy বিন্দুতে x real axis বরাবর এবং y imaginary axis বরাবর নির্দেশ করে।"
+},
+{
+"TopicName": "Modulus",
+"Explanation": "জটিল সংখ্যা z = x + iy হলে এর modulus হলো |z| = √(x^2 + y^2)। Modulus সবসময় ধনাত্মক বাস্তব সংখ্যা বা শূন্য হয়।"
+},
+{
+"TopicName": "Argument",
+"Explanation": "জটিল সংখ্যা z = x + iy Argand plane-এ real axis-এর ধনাত্মক দিকের সঙ্গে যে কোণ উৎপন্ন করে, তাকে argument বলে। Principal argument সাধারণত -π < θ ≤ π এর মধ্যে নেওয়া হয়।"
+},
+{
+"TopicName": "Principal Argument Quadrant Rule",
+"Explanation": "১ম চতুর্ভাগে θ = tan⁻¹|y/x|, ২য় চতুর্ভাগে θ = π - tan⁻¹|y/x|, ৩য় চতুর্ভাগে θ = -π + tan⁻¹|y/x| এবং ৪র্থ চতুর্ভাগে θ = -tan⁻¹|y/x|।"
+},
+{
+"TopicName": "Modulus ও Argument Example",
+"Explanation": "z = -1 - √3i হলে x = -1 এবং y = -√3। তাই |z| = √[(-1)^2 + (-√3)^2] = 2। বিন্দুটি ৩য় চতুর্ভাগে, তাই θ = -π + tan⁻¹(√3) = -2π/3।"
+},
+{
+"TopicName": "Cartesian Form",
+"Explanation": "জটিল সংখ্যার Cartesian form হলো z = x + iy। এখানে x real part এবং y imaginary coefficient।"
+},
+{
+"TopicName": "Polar Form",
+"Explanation": "জটিল সংখ্যা z = x + iy এর modulus r এবং argument θ হলে polar form হলো z = r(cosθ + isinθ)।"
+},
+{
+"TopicName": "Euler Form",
+"Explanation": "Euler formula অনুযায়ী e^(iθ) = cosθ + isinθ। তাই জটিল সংখ্যার exponential form হলো z = r e^(iθ)।"
+},
+{
+"TopicName": "1+i এর Polar Form",
+"Explanation": "z = 1+i হলে r = √(1^2+1^2) = √2 এবং θ = tan⁻¹(1/1) = π/4। তাই polar form: z = √2(cosπ/4 + isinπ/4)।"
+},
+{
+"TopicName": "1+i এর Euler Form",
+"Explanation": "z = 1+i এর Euler form হলো z = √2 e^(iπ/4)। কারণ এখানে modulus √2 এবং argument π/4।"
+},
+{
+"TopicName": "জটিল সংখ্যার বর্গমূল",
+"Explanation": "জটিল সংখ্যা a+ib এর বর্গমূল বের করতে √(a+ib) = x+iy ধরে দুই পাশে বর্গ করতে হয়। এরপর বাস্তব ও কাল্পনিক অংশ তুলনা করে x ও y নির্ণয় করা হয়।"
+},
+{
+"TopicName": "Square Root Shortcut",
+"Explanation": "জটিল সংখ্যার বর্গমূল দ্রুত বের করতে কাল্পনিক অংশকে 2pq আকারে সাজাতে হয়, যাতে পুরো সংখ্যাটি (p+iq)^2 বা (p-iq)^2 আকারে লেখা যায়।"
+},
+{
+"TopicName": "√(-7+24i) Example",
+"Explanation": "-7 + 24i = 3^2 + 2·3·4i + (4i)^2 = (3+4i)^2। তাই √(-7+24i) = ±(3+4i)।"
+},
+{
+"TopicName": "এককের কাল্পনিক ঘনমূল",
+"Explanation": "1-এর তিনটি cube root হলো 1, ω, ω^2। এখানে ω = (-1+√3i)/2 এবং ω^2 = (-1-√3i)/2।"
+},
+{
+"TopicName": "ω এর মৌলিক ধর্ম",
+"Explanation": "ω-এর গুরুত্বপূর্ণ ধর্মগুলো হলো 1 + ω + ω^2 = 0, ω + ω^2 = -1, 1 + ω = -ω^2 এবং ω^3 = 1।"
+},
+{
+"TopicName": "Powers of ω",
+"Explanation": "ω-এর বড় power নির্ণয়ের জন্য power-কে 3 দ্বারা ভাগ করতে হয়। ভাগশেষ 0 হলে মান 1, ভাগশেষ 1 হলে ω এবং ভাগশেষ 2 হলে ω^2।"
+},
+{
+"TopicName": "ω Identity Example",
+"Explanation": "(1-ω+ω^2)^5 + (1+ω-ω^2)^5-এ 1+ω^2 = -ω এবং 1+ω = -ω^2 বসালে expression হয় (-2ω)^5 + (-2ω^2)^5। সরল করলে মান 32 পাওয়া যায়।"
+},
+{
+"TopicName": "জটিল সংখ্যার মান নির্ণয়",
+"Explanation": "কোনো জটিল মান যেমন x = -1 + √2i দেওয়া থাকলে আগে i মুক্ত করে x-এর একটি দ্বিঘাত সমীকরণ তৈরি করতে হয়। এরপর সেই সমীকরণ ব্যবহার করে বড় expression-এর মান বের করা যায়।"
+},
+{
+"TopicName": "i মুক্ত করে সমীকরণ তৈরি",
+"Explanation": "যদি x = -1 + √2i হয়, তবে x+1 = √2i। দুই পাশে বর্গ করলে (x+1)^2 = -2, অর্থাৎ x^2 + 2x + 3 = 0।"
+},
+{
+"TopicName": "Complex Expression Example",
+"Explanation": "x = -1 + √2i হলে x^2 + 2x + 3 = 0। প্রদত্ত x^4 + 4x^3 + 6x^2 + 4x + 9-কে x^2+2x+3 এর গুণিতক আকারে সাজালে সব অংশ 0 হয়ে যায় এবং অবশিষ্ট মান 12।"
+},
+{
+"TopicName": "Locus of Complex Number",
+"Explanation": "জটিল সংখ্যার equation-এ z = x + iy বসিয়ে x ও y-এর বাস্তব equation পাওয়া যায়। এই equation যে জ্যামিতিক চিত্র নির্দেশ করে, তাকে জটিল সংখ্যার সঞ্চারপথ বা locus বলে।"
+},
+{
+"TopicName": "|z-z1| = |z-z2| Locus",
+"Explanation": "|z-z1| = |z-z2| হলে z বিন্দুটি z1 ও z2 থেকে সমদূরবর্তী হয়। তাই এর locus হলো z1z2 রেখাংশের লম্ব দ্বিখণ্ডক, অর্থাৎ একটি সরলরেখা।"
+},
+{
+"TopicName": "|z-z0| = k Locus",
+"Explanation": "|z-z0| = k হলে z বিন্দুটি নির্দিষ্ট z0 বিন্দু থেকে k দূরত্বে থাকে। তাই locus হলো একটি বৃত্ত, যার কেন্দ্র z0 এবং ব্যাসার্ধ k।"
+},
+{
+"TopicName": "Locus Example",
+"Explanation": "|z-3| = 2|z+3| হলে z = x+iy বসালে √[(x-3)^2+y^2] = 2√[(x+3)^2+y^2]। বর্গ করে সরল করলে x^2 + y^2 + 10x + 9 = 0 পাওয়া যায়, যা একটি বৃত্ত।"
+},
+{
+"TopicName": "Conjugate Complex Number",
+"Explanation": "জটিল সংখ্যা z = x + iy হলে এর conjugate বা অনুবন্ধী হলো z̄ = x - iy। অর্থাৎ imaginary part-এর চিহ্ন পরিবর্তন হয়।"
+},
+{
+"TopicName": "Conjugate-এর Modulus ধর্ম",
+"Explanation": "z = x + iy হলে z·z̄ = (x+iy)(x-iy) = x^2 + y^2 = |z|^2। এটি conjugate-এর সবচেয়ে গুরুত্বপূর্ণ ধর্ম।"
+},
+{
+"TopicName": "Conjugate of Sum",
+"Explanation": "দুটি জটিল সংখ্যা z1 ও z2 হলে conjugate of sum: overline(z1+z2) = z̄1 + z̄2। অর্থাৎ যোগের conjugate হলো conjugate-গুলোর যোগ।"
+},
+{
+"TopicName": "Conjugate of Quotient",
+"Explanation": "দুটি জটিল সংখ্যা z1 ও z2 হলে overline(z1/z2) = z̄1/z̄2, যেখানে z2 ≠ 0। অর্থাৎ ভাগের conjugate হলো conjugate-গুলোর ভাগ।"
+}
+]
+},
+{
+"Chapter": "বহুপদী ও বহুপদী সমীকরণ",
+"Topic": [
+{
+"TopicName": "বহুপদী সমীকরণ",
+"Explanation": "যে সমীকরণে চলকের ঘাতগুলো অঋণাত্মক পূর্ণসংখ্যা হয়, তাকে বহুপদী সমীকরণ বলে। যেমন ax^2 + bx + c = 0 একটি দ্বিঘাত বহুপদী সমীকরণ।"
+},
+{
+"TopicName": "দ্বিঘাত সমীকরণ",
+"Explanation": "ax^2 + bx + c = 0 আকারের সমীকরণকে দ্বিঘাত সমীকরণ বলে, যেখানে a ≠ 0। এর মূলদ্বয় নির্ণয়ের সূত্র হলো x = [-b ± √(b^2 - 4ac)]/(2a)।"
+},
+{
+"TopicName": "Discriminant",
+"Explanation": "দ্বিঘাত সমীকরণ ax^2 + bx + c = 0 এর D = b^2 - 4ac-কে নিশ্চায়ক বা discriminant বলে। D-এর মানের ওপর মূলের প্রকৃতি নির্ভর করে।"
+},
+{
+"TopicName": "D > 0 এবং পূর্ণবর্গ হলে",
+"Explanation": "যদি D > 0 এবং D একটি পূর্ণবর্গ সংখ্যা হয়, তবে দ্বিঘাত সমীকরণের মূলদ্বয় বাস্তব, অসমান ও মূলদ হবে।"
+},
+{
+"TopicName": "D > 0 কিন্তু পূর্ণবর্গ না হলে",
+"Explanation": "যদি D > 0 কিন্তু D পূর্ণবর্গ না হয়, তবে মূলদ্বয় বাস্তব, অসমান ও অমূলদ হবে।"
+},
+{
+"TopicName": "D = 0 হলে",
+"Explanation": "যদি D = 0 হয়, তবে দ্বিঘাত সমীকরণের মূলদ্বয় বাস্তব ও সমান হয়। তখন প্রতিটি মূল = -b/(2a)।"
+},
+{
+"TopicName": "D < 0 হলে",
+"Explanation": "যদি D < 0 হয়, তবে মূলদ্বয় অবাস্তব বা কাল্পনিক এবং পরস্পর অনুবন্ধী হয়। অর্থাৎ মূলদ্বয় m+in এবং m-in আকারের হয়।"
+},
+{
+"TopicName": "বাস্তব ও সমান মূলের শর্ত",
+"Explanation": "দ্বিঘাত সমীকরণের মূল বাস্তব ও সমান হওয়ার শর্ত হলো D = 0। অর্থাৎ b^2 - 4ac = 0।"
+},
+{
+"TopicName": "Nature of Roots Example",
+"Explanation": "(k+1)x^2 + 2(k+3)x + (2k+3) = 0 সমীকরণের মূল বাস্তব ও সমান হলে D = 0। তাই [2(k+3)]^2 - 4(k+1)(2k+3) = 0। সরল করলে k^2 - k - 6 = 0, অর্থাৎ k = 3 অথবা -2।"
+},
+{
+"TopicName": "মূল ও সহগের সম্পর্ক",
+"Explanation": "ax^2 + bx + c = 0 সমীকরণের মূলদ্বয় α ও β হলে α + β = -b/a এবং αβ = c/a।"
+},
+{
+"TopicName": "মূলদ্বয়ের বর্গের যোগফল",
+"Explanation": "যদি α ও β কোনো দ্বিঘাত সমীকরণের মূল হয়, তবে α^2 + β^2 = (α + β)^2 - 2αβ।"
+},
+{
+"TopicName": "মূলদ্বয়ের ঘনের যোগফল",
+"Explanation": "যদি α ও β কোনো দ্বিঘাত সমীকরণের মূল হয়, তবে α^3 + β^3 = (α + β)^3 - 3αβ(α + β)।"
+},
+{
+"TopicName": "মূলদ্বয়ের পার্থক্য",
+"Explanation": "দ্বিঘাত সমীকরণের মূলদ্বয় α ও β হলে |α - β| = √[(α + β)^2 - 4αβ]।"
+},
+{
+"TopicName": "Root Relation Example",
+"Explanation": "2x^2 - 4x + 1 = 0 সমীকরণের মূল α, β হলে α+β = 2 এবং αβ = 1/2। তাই α^3 + β^3 = (2)^3 - 3(1/2)(2) = 8 - 3 = 5।"
+},
+{
+"TopicName": "নতুন দ্বিঘাত সমীকরণ গঠন",
+"Explanation": "যদি কোনো সমীকরণের নতুন মূলদ্বয়ের যোগফল S এবং গুণফল P হয়, তবে নতুন দ্বিঘাত সমীকরণ হবে x^2 - Sx + P = 0।"
+},
+{
+"TopicName": "প্রতিসম মূলের Shortcut",
+"Explanation": "যদি ax^2 + bx + c = 0 সমীকরণের মূল α, β হয়, তবে 1/α, 1/β মূলবিশিষ্ট সমীকরণ হবে cx^2 + bx + a = 0। অর্থাৎ a ও c-এর স্থান পরিবর্তন হয়।"
+},
+{
+"TopicName": "ঋণাত্মক মূলবিশিষ্ট সমীকরণ",
+"Explanation": "যদি ax^2 + bx + c = 0 সমীকরণের মূল α, β হয়, তবে -α, -β মূলবিশিষ্ট সমীকরণ হবে ax^2 - bx + c = 0। অর্থাৎ b-এর চিহ্ন পরিবর্তিত হয়।"
+},
+{
+"TopicName": "α+k, β+k মূলবিশিষ্ট সমীকরণ",
+"Explanation": "যদি ax^2 + bx + c = 0 সমীকরণের মূল α, β হয়, তবে α+k, β+k মূলবিশিষ্ট সমীকরণ পেতে মূল সমীকরণে x-এর জায়গায় x-k বসাতে হয়।"
+},
+{
+"TopicName": "Reciprocal Roots Example",
+"Explanation": "x^2 - 5x + 3 = 0 সমীকরণের মূল α, β হলে 1/α ও 1/β মূলবিশিষ্ট সমীকরণ হবে 3x^2 - 5x + 1 = 0।"
+},
+{
+"TopicName": "ত্রিঘাত সমীকরণের মূল ও সহগের সম্পর্ক",
+"Explanation": "ax^3 + bx^2 + cx + d = 0 সমীকরণের মূল α, β, γ হলে α+β+γ = -b/a, αβ+βγ+γα = c/a এবং αβγ = -d/a।"
+},
+{
+"TopicName": "চতুর্ঘাত সমীকরণের মূল ও সহগের সম্পর্ক",
+"Explanation": "ax^4 + bx^3 + cx^2 + dx + e = 0 সমীকরণের মূল α, β, γ, δ হলে একক যোগফল -b/a, জোড়ায় জোড়ায় গুণফলের যোগফল c/a, তিনটির গুণফলের যোগফল -d/a এবং চারটির গুণফল e/a।"
+},
+{
+"TopicName": "ত্রিঘাত সমীকরণ Example",
+"Explanation": "x^3 - 3x^2 + 2x - 5 = 0 সমীকরণের মূল α, β, γ হলে α+β+γ = 3 এবং αβ+βγ+γα = 2। তাই α^2+β^2+γ^2 = (α+β+γ)^2 - 2(αβ+βγ+γα) = 9 - 4 = 5।"
+},
+{
+"TopicName": "Common Root",
+"Explanation": "দুটি সমীকরণের একটি সাধারণ মূল থাকলে সেই মূল দুইটি সমীকরণকেই সিদ্ধ করবে। সাধারণ মূল সংক্রান্ত সমস্যায় সাধারণত দুই সমীকরণ থেকে একই চলক বাদ দিয়ে k বা অন্য ধ্রুবকের মান নির্ণয় করা হয়।"
+},
+{
+"TopicName": "Common Root-এর শর্ত",
+"Explanation": "a1x^2 + b1x + c1 = 0 এবং a2x^2 + b2x + c2 = 0 সমীকরণদ্বয়ের একটি সাধারণ মূল থাকলে cross-multiplication পদ্ধতিতে শর্ত পাওয়া যায়: (c1a2 - c2a1)^2 = (a1b2 - a2b1)(b1c2 - b2c1)।"
+},
+{
+"TopicName": "Common Root Example",
+"Explanation": "x^2 + kx - 6 = 0 এবং x^2 - 2x - k = 0 সমীকরণদ্বয়ের সাধারণ মূল α হলে দুই সমীকরণ বিয়োগ করে α = (6-k)/(k+2) পাওয়া যায়। এই মান বসিয়ে সরল করলে k = -3 অথবা 4।"
+},
+{
+"TopicName": "Remainder Theorem",
+"Explanation": "কোনো বহুপদী f(x)-কে (x-a) দ্বারা ভাগ করলে ভাগশেষ হয় f(a)। এটিকে ভাগশেষ উপপাদ্য বলে।"
+},
+{
+"TopicName": "Factor Theorem",
+"Explanation": "যদি f(a) = 0 হয়, তবে (x-a) হলো f(x)-এর একটি উৎপাদক। এটিকে উৎপাদক উপপাদ্য বলে।"
+},
+{
+"TopicName": "জটিল মূলের বৈশিষ্ট্য",
+"Explanation": "বাস্তব সহগবিশিষ্ট কোনো বহুপদী সমীকরণের একটি জটিল মূল a+ib হলে অপর একটি মূল অবশ্যই তার অনুবন্ধী a-ib হবে।"
+},
+{
+"TopicName": "অমূলদ মূলের বৈশিষ্ট্য",
+"Explanation": "মূলদ সহগবিশিষ্ট কোনো সমীকরণের একটি অমূলদ মূল a+√b হলে অপর একটি মূল সাধারণত a-√b হয়। অর্থাৎ অমূলদ মূল অনুবন্ধী জোড়ায় আসে।"
+},
+{
+"TopicName": "Complex Root দিয়ে সমীকরণ গঠন",
+"Explanation": "যদি কোনো বাস্তব সহগবিশিষ্ট দ্বিঘাত সমীকরণের একটি মূল 1+2i হয়, তবে অপর মূল হবে 1-2i। কারণ জটিল মূল অনুবন্ধী জোড়ায় থাকে।"
+},
+{
+"TopicName": "Complex Root Example",
+"Explanation": "মূলদ্বয় 1+2i এবং 1-2i হলে তাদের যোগফল 2 এবং গুণফল (1+2i)(1-2i)=5। তাই সমীকরণ হবে x^2 - 2x + 5 = 0।"
+},
+{
+"TopicName": "বহুপদী ফাংশনের চরম মান",
+"Explanation": "দ্বিঘাত রাশি f(x) = ax^2 + bx + c-এর চরম মান পাওয়া যায় x = -b/(2a) বিন্দুতে।"
+},
+{
+"TopicName": "চরম মানের সূত্র",
+"Explanation": "দ্বিঘাত রাশি ax^2 + bx + c-এর চরম মান হলো (4ac - b^2)/(4a)। যদি a > 0 হয়, তবে এটি সর্বনিম্ন মান এবং যদি a < 0 হয়, তবে এটি সর্বোচ্চ মান।"
+},
+{
+"TopicName": "সর্বনিম্ন মান",
+"Explanation": "যদি f(x) = ax^2 + bx + c এবং a > 0 হয়, তবে parabola উপরের দিকে খোলা থাকে। তাই function-এর সর্বনিম্ন মান থাকে।"
+},
+{
+"TopicName": "সর্বোচ্চ মান",
+"Explanation": "যদি f(x) = ax^2 + bx + c এবং a < 0 হয়, তবে parabola নিচের দিকে খোলা থাকে। তাই function-এর সর্বোচ্চ মান থাকে।"
+}
+]
+},
+{
+"Chapter": "কনিক",
+"Topic": [
+{
+"TopicName": "কনিক",
+"Explanation": "একটি সমবৃত্তভূমিক শঙ্কুকে বিভিন্ন সমতল দ্বারা ছেদ করলে যে বক্ররেখাগুলো তৈরি হয়, তাদের কনিক বা conic section বলে। প্রধান কনিক হলো parabola, ellipse এবং hyperbola।"
+},
+{
+"TopicName": "Eccentricity",
+"Explanation": "কোনো চলমান বিন্দু P থেকে স্থির বিন্দু S বা focus-এর দূরত্ব এবং P থেকে স্থির সরলরেখা বা directrix-এর লম্ব দূরত্বের অনুপাতকে eccentricity বলে। সূত্র: SP/PM = e বা SP = e·PM।"
+},
+{
+"TopicName": "Eccentricity অনুযায়ী কনিকের প্রকার",
+"Explanation": "e-এর মান অনুযায়ী কনিকের প্রকার নির্ধারিত হয়। e = 0 হলে circle, e = 1 হলে parabola, 0 < e < 1 হলে ellipse এবং e > 1 হলে hyperbola।"
+},
+{
+"TopicName": "Focus ও Directrix থেকে কনিকের সমীকরণ",
+"Explanation": "Focus S(α,β), directrix ax+by+c=0 এবং কনিকের ওপর P(x,y) হলে SP = √[(x-α)^2+(y-β)^2] এবং PM = |ax+by+c|/√(a^2+b^2)। এরপর SP^2 = e^2PM^2 বসিয়ে সমীকরণ তৈরি করা হয়।"
+},
+{
+"TopicName": "SP = e·PM Method",
+"Explanation": "যেকোনো conic-এর equation focus ও directrix থেকে বের করার universal method হলো SP = e·PM। Parabola হলে e=1, ellipse হলে e<1 এবং hyperbola হলে e>1 বসাতে হয়।"
+},
+{
+"TopicName": "Focus-Directrix Example",
+"Explanation": "পরাবৃত্তের focus (1,1) এবং directrix 3x+4y-1=0 হলে e=1। তাই (x-1)^2+(y-1)^2 = [(3x+4y-1)/5]^2। সরল করলে 16x^2 - 24xy + 9y^2 - 44x - 42y + 49 = 0।"
+},
+{
+"TopicName": "Parabola",
+"Explanation": "যে conic-এর eccentricity e = 1, তাকে parabola বলে। Parabola-র যেকোনো বিন্দু focus ও directrix থেকে সমদূরবর্তী থাকে।"
+},
+{
+"TopicName": "y^2 = 4ax Parabola",
+"Explanation": "y^2 = 4ax হলো origin-এ vertex বিশিষ্ট standard parabola। এর vertex (0,0), focus (a,0), axis y=0, directrix x=-a এবং latus rectum-এর দৈর্ঘ্য 4a।"
+},
+{
+"TopicName": "x^2 = 4ay Parabola",
+"Explanation": "x^2 = 4ay হলো origin-এ vertex বিশিষ্ট আরেকটি standard parabola। এর vertex (0,0), focus (0,a), axis x=0, directrix y=-a এবং latus rectum-এর দৈর্ঘ্য 4a।"
+},
+{
+"TopicName": "Latus Rectum of Parabola",
+"Explanation": "পরাবৃত্তের focus দিয়ে অক্ষের ওপর লম্ব যে জ্যা অঙ্কিত হয়, তাকে latus rectum বলে। y^2 = 4ax বা x^2 = 4ay পরাবৃত্তে latus rectum-এর দৈর্ঘ্য 4a।"
+},
+{
+"TopicName": "Shifted Parabola",
+"Explanation": "যদি vertex (h,k) হয় এবং parabola x-axis-এর সমান্তরাল অক্ষবিশিষ্ট হয়, তবে equation (y-k)^2 = 4a(x-h)। আর y-axis-এর সমান্তরাল অক্ষবিশিষ্ট হলে equation (x-h)^2 = 4a(y-k)।"
+},
+{
+"TopicName": "Parabola Vertex ও Focus Example",
+"Explanation": "y^2 - 4y - 8x + 28 = 0 সমীকরণকে সাজালে (y-2)^2 = 8(x-3) পাওয়া যায়। এখানে 4a=8, তাই a=2। সুতরাং vertex (3,2) এবং focus (5,2)।"
+},
+{
+"TopicName": "Ellipse",
+"Explanation": "যে conic-এর eccentricity 0 < e < 1, তাকে ellipse বা উপবৃত্ত বলে। Ellipse-এ একটি major axis এবং একটি minor axis থাকে।"
+},
+{
+"TopicName": "Standard Ellipse",
+"Explanation": "Ellipse-এর standard equation হলো x^2/a^2 + y^2/b^2 = 1। যদি a > b হয়, তবে major axis x-axis বরাবর এবং center (0,0)।"
+},
+{
+"TopicName": "Ellipse-এর Eccentricity",
+"Explanation": "x^2/a^2 + y^2/b^2 = 1 এবং a > b হলে eccentricity e = √(1 - b^2/a^2)। মনে রাখার নিয়ম: e = √(1 - ছোট^2/বড়^2)।"
+},
+{
+"TopicName": "Ellipse-এর Vertices",
+"Explanation": "x^2/a^2 + y^2/b^2 = 1 এবং a > b হলে vertices হলো (±a,0)। Major axis-এর দৈর্ঘ্য 2a এবং minor axis-এর দৈর্ঘ্য 2b।"
+},
+{
+"TopicName": "Ellipse-এর Foci",
+"Explanation": "x^2/a^2 + y^2/b^2 = 1 এবং a > b হলে foci হলো (±ae,0)। এখানে e হলো eccentricity।"
+},
+{
+"TopicName": "Ellipse-এর Directrix",
+"Explanation": "x^2/a^2 + y^2/b^2 = 1 এবং a > b হলে directrix-এর equation হলো x = ±a/e।"
+},
+{
+"TopicName": "Ellipse-এর Latus Rectum",
+"Explanation": "x^2/a^2 + y^2/b^2 = 1 এবং a > b হলে latus rectum-এর দৈর্ঘ্য = 2b^2/a। অর্থাৎ 2 × ছোট^2 / বড়।"
+},
+{
+"TopicName": "Ellipse Example",
+"Explanation": "9x^2 + 16y^2 = 144 কে standard form-এ লিখলে x^2/16 + y^2/9 = 1। এখানে a=4, b=3। তাই e = √7/4 এবং latus rectum-এর দৈর্ঘ্য = 2×9/4 = 9/2।"
+},
+{
+"TopicName": "Hyperbola",
+"Explanation": "যে conic-এর eccentricity e > 1, তাকে hyperbola বা অধিবৃত্ত বলে। Hyperbola-র standard equation-এ মাঝখানে minus sign থাকে।"
+},
+{
+"TopicName": "Standard Hyperbola",
+"Explanation": "Hyperbola-এর standard equation হলো x^2/a^2 - y^2/b^2 = 1। এখানে transverse axis x-axis বরাবর এবং conjugate axis y-axis বরাবর।"
+},
+{
+"TopicName": "Hyperbola-এর Eccentricity",
+"Explanation": "x^2/a^2 - y^2/b^2 = 1 hyperbola-এর eccentricity e = √(1 + b^2/a^2)। তাই hyperbola-এর ক্ষেত্রে e সবসময় 1-এর চেয়ে বড়।"
+},
+{
+"TopicName": "Hyperbola-এর Transverse Axis",
+"Explanation": "x^2/a^2 - y^2/b^2 = 1 hyperbola-তে positive term যার নিচে থাকে, সেটিই transverse axis নির্দেশ করে। এর দৈর্ঘ্য 2a।"
+},
+{
+"TopicName": "Hyperbola-এর Conjugate Axis",
+"Explanation": "x^2/a^2 - y^2/b^2 = 1 hyperbola-তে conjugate axis-এর দৈর্ঘ্য 2b।"
+},
+{
+"TopicName": "Hyperbola-এর Foci ও Directrix",
+"Explanation": "x^2/a^2 - y^2/b^2 = 1 hyperbola-এর foci হলো (±ae,0) এবং directrix হলো x = ±a/e।"
+},
+{
+"TopicName": "Hyperbola-এর Latus Rectum",
+"Explanation": "x^2/a^2 - y^2/b^2 = 1 hyperbola-এর latus rectum-এর দৈর্ঘ্য = 2b^2/a।"
+},
+{
+"TopicName": "Hyperbola-এর Asymptotes",
+"Explanation": "x^2/a^2 - y^2/b^2 = 1 hyperbola-এর asymptote-এর equation হলো y = ±(b/a)x।"
+},
+{
+"TopicName": "পরাবৃত্তের সমীকরণ নির্ণয়",
+"Explanation": "পরাবৃত্তের vertex (h,k) এবং axis x-axis-এর সমান্তরাল হলে equation (y-k)^2 = ±4a(x-h)। axis y-axis-এর সমান্তরাল হলে equation (x-h)^2 = ±4a(y-k)।"
+},
+{
+"TopicName": "পরাবৃত্তের Equation Example",
+"Explanation": "পরাবৃত্তের vertex (4,-3), latus rectum-এর দৈর্ঘ্য 4 এবং axis x-axis-এর সমান্তরাল হলে |4a|=4, তাই a=1। সমীকরণ: (y+3)^2 = ±4(x-4)। ফলে y^2+6y-4x+25=0 অথবা y^2+6y+4x-7=0।"
+},
+{
+"TopicName": "উপবৃত্তের সমীকরণ নির্ণয়",
+"Explanation": "উপবৃত্তের center সাধারণত (0,0) ধরে x^2/a^2 + y^2/b^2 = 1 নেওয়া হয়। প্রদত্ত শর্ত যেমন কোনো বিন্দু দিয়ে যায়, eccentricity বা focus ব্যবহার করে a^2 ও b^2 নির্ণয় করতে হয়।"
+},
+{
+"TopicName": "অধিবৃত্তের সমীকরণ নির্ণয়",
+"Explanation": "অধিবৃত্তের center (0,0) হলে সাধারণত x^2/a^2 - y^2/b^2 = 1 বা y^2/a^2 - x^2/b^2 = 1 নেওয়া হয়। প্রদত্ত focus, eccentricity বা point condition থেকে a^2 ও b^2 বের করতে হয়।"
+},
+{
+"TopicName": "Parabola-তে y = mx + c Tangency Condition",
+"Explanation": "y = mx + c সরলরেখাটি y^2 = 4ax পরাবৃত্তের tangent হলে tangency condition হলো c = a/m।"
+},
+{
+"TopicName": "Ellipse-তে y = mx + c Tangency Condition",
+"Explanation": "y = mx + c সরলরেখাটি x^2/a^2 + y^2/b^2 = 1 উপবৃত্তের tangent হলে c = ±√(a^2m^2 + b^2)।"
+},
+{
+"TopicName": "Hyperbola-তে y = mx + c Tangency Condition",
+"Explanation": "y = mx + c সরলরেখাটি x^2/a^2 - y^2/b^2 = 1 অধিবৃত্তের tangent হলে c = ±√(a^2m^2 - b^2)।"
+},
+{
+"TopicName": "General Conic Equation",
+"Explanation": "কনিকের সাধারণ দ্বিতীয় ঘাত সমীকরণ হলো ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0। এখান থেকে h^2 - ab দেখে conic-এর প্রকৃতি নির্ণয় করা যায়।"
+},
+{
+"TopicName": "Parabola Test",
+"Explanation": "সাধারণ conic equation-এ যদি h^2 - ab = 0 হয়, তবে conic-টি parabola নির্দেশ করে। সাধারণত xy পদ না থাকলে x^2 বা y^2-এর যেকোনো একটি পদ থাকে।"
+},
+{
+"TopicName": "Ellipse Test",
+"Explanation": "সাধারণ conic equation ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0-এ যদি h^2 - ab < 0 হয়, তবে conic-টি ellipse নির্দেশ করে।"
+},
+{
+"TopicName": "Hyperbola Test",
+"Explanation": "সাধারণ conic equation-এ যদি h^2 - ab > 0 হয়, তবে conic-টি hyperbola নির্দেশ করে।"
+},
+{
+"TopicName": "Circle Test",
+"Explanation": "সাধারণ conic equation-এ যদি h = 0 এবং a = b হয়, তবে conic-টি circle নির্দেশ করে। অর্থাৎ x^2 ও y^2-এর সহগ সমান এবং xy পদ নেই।"
+}
+]
+},
+{
+"Chapter": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+"Topic": [
+{
+"TopicName": "বিপরীত ত্রিকোণমিতিক ফাংশন",
+"Explanation": "ত্রিকোণমিতিক ratio থেকে কোণের মান নির্ণয়ের function-কে inverse trigonometric function বলে। যেমন sin⁻¹x, cos⁻¹x, tan⁻¹x ইত্যাদি।"
+},
+{
+"TopicName": "Triangle Method",
+"Explanation": "Inverse trigonometric function সরল করার জন্য সমকোণী triangle method ব্যবহার করা হয়। যেমন sin⁻¹x থাকলে sinθ = x ধরে triangle এঁকে অন্য ratio বের করা যায়।"
+},
+{
+"TopicName": "Right Triangle Relation",
+"Explanation": "সমকোণী triangle-এ অতিভুজ² = ভূমি² + লম্ব²। এই সম্পর্ক ব্যবহার করে inverse trigonometric expression-এ missing side বের করা হয়।"
+},
+{
+"TopicName": "Cancellation Rule",
+"Explanation": "একই trigonometric function ও তার inverse পাশাপাশি থাকলে কাটাকাটি হয়। যেমন sin(sin⁻¹x) = x এবং tan(tan⁻¹x) = x।"
+},
+{
+"TopicName": "Triangle Method Example",
+"Explanation": "sin cos⁻¹ tan sin⁻¹(3/5)-এ প্রথমে sin⁻¹(3/5) থেকে triangle এঁকে tan = 3/4 পাওয়া যায়। এরপর cos⁻¹(3/4) থেকে sin = √7/4 পাওয়া যায়। তাই চূড়ান্ত মান √7/4।"
+},
+{
+"TopicName": "tan⁻¹x + tan⁻¹y Formula",
+"Explanation": "tan⁻¹x + tan⁻¹y = tan⁻¹[(x+y)/(1-xy)], যখন xy < 1। এটি inverse tangent যোগের সবচেয়ে গুরুত্বপূর্ণ সূত্র।"
+},
+{
+"TopicName": "tan⁻¹x - tan⁻¹y Formula",
+"Explanation": "tan⁻¹x - tan⁻¹y = tan⁻¹[(x-y)/(1+xy)]। Inverse tangent-এর বিয়োগফল সরল করতে এই সূত্র ব্যবহার করা হয়।"
+},
+{
+"TopicName": "তিনটি tan⁻¹ পদের Formula",
+"Explanation": "tan⁻¹x + tan⁻¹y + tan⁻¹z = tan⁻¹[(x+y+z-xyz)/(1-xy-yz-zx)]। তিনটি inverse tangent যোগ করতে এই সূত্র ব্যবহার করা যায়।"
+},
+{
+"TopicName": "tan⁻¹ যোগের Example",
+"Explanation": "tan⁻¹(1/2) + tan⁻¹(1/3) = tan⁻¹[((1/2)+(1/3))/(1-(1/2)(1/3))] = tan⁻¹(1) = π/4।"
+},
+{
+"TopicName": "sin⁻¹ বা cos⁻¹ থেকে tan⁻¹ রূপান্তর",
+"Explanation": "যদি expression-এ sin⁻¹ বা cos⁻¹ এর যোগফল থাকে, তাহলে triangle method দিয়ে আগে tan⁻¹ form-এ রূপান্তর করলে হিসাব সহজ হয়।"
+},
+{
+"TopicName": "2tan⁻¹x Formula",
+"Explanation": "2tan⁻¹x-কে বিভিন্ন form-এ লেখা যায়: 2tan⁻¹x = sin⁻¹[2x/(1+x²)] = cos⁻¹[(1-x²)/(1+x²)] = tan⁻¹[2x/(1-x²)]।"
+},
+{
+"TopicName": "2tan⁻¹x রূপান্তর Example",
+"Explanation": "2tan⁻¹(1/5) = tan⁻¹[(2×1/5)/(1-(1/5)²)] = tan⁻¹(5/12)। এরপর tan⁻¹(5/12)+tan⁻¹(1/7) = tan⁻¹(47/79)।"
+},
+{
+"TopicName": "sin⁻¹x + cos⁻¹x Identity",
+"Explanation": "যেকোনো গ্রহণযোগ্য x-এর জন্য sin⁻¹x + cos⁻¹x = π/2। এটি inverse trigonometric identity-র সবচেয়ে common formula।"
+},
+{
+"TopicName": "tan⁻¹x + cot⁻¹x Identity",
+"Explanation": "tan⁻¹x + cot⁻¹x = π/2। এই formula inverse tangent ও inverse cotangent সম্পর্কিত সমস্যা সরল করতে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "sec⁻¹x + cosec⁻¹x Identity",
+"Explanation": "sec⁻¹x + cosec⁻¹x = π/2। এটি inverse secant ও inverse cosecant-এর মধ্যে সম্পর্ক প্রকাশ করে।"
+},
+{
+"TopicName": "ত্রিকোণমিতিক সমীকরণ",
+"Explanation": "যে সমীকরণে trigonometric function যেমন sinx, cosx, tanx থাকে, তাকে trigonometric equation বলে। এর সমাধানে সাধারণ সমাধান formula ব্যবহার করা হয়।"
+},
+{
+"TopicName": "sinx = 0 এর সমাধান",
+"Explanation": "sinx = 0 হলে সাধারণ সমাধান x = nπ, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "cosx = 0 এর সমাধান",
+"Explanation": "cosx = 0 হলে সাধারণ সমাধান x = (2n+1)π/2, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "tanx = 0 এর সমাধান",
+"Explanation": "tanx = 0 হলে সাধারণ সমাধান x = nπ, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "sinx = sinα এর সমাধান",
+"Explanation": "sinx = sinα হলে সাধারণ সমাধান x = nπ + (-1)^nα, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "cosx = cosα এর সমাধান",
+"Explanation": "cosx = cosα হলে সাধারণ সমাধান x = 2nπ ± α, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "tanx = tanα এর সমাধান",
+"Explanation": "tanx = tanα হলে সাধারণ সমাধান x = nπ + α, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "sinx = 1 এর সমাধান",
+"Explanation": "sinx = 1 হলে সাধারণ সমাধান x = (4n+1)π/2, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "sinx = -1 এর সমাধান",
+"Explanation": "sinx = -1 হলে সাধারণ সমাধান x = (4n-1)π/2, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "cosx = 1 এর সমাধান",
+"Explanation": "cosx = 1 হলে সাধারণ সমাধান x = 2nπ, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "cosx = -1 এর সমাধান",
+"Explanation": "cosx = -1 হলে সাধারণ সমাধান x = (2n+1)π, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "Factoring Method",
+"Explanation": "ত্রিকোণমিতিক সমীকরণে সব পদ এক পাশে এনে উৎপাদকে বিশ্লেষণ করা হয়। এরপর A·B = 0 হলে A = 0 অথবা B = 0 ধরে আলাদা সমাধান বের করা হয়।"
+},
+{
+"TopicName": "tan²x + cot²x = 2 Example",
+"Explanation": "tan²x + cot²x = 2 হলে tan²x + 1/tan²x = 2। সরল করলে (tan²x - 1)^2 = 0, তাই tan²x = 1। অর্থাৎ tanx = ±1, তাই x = nπ ± π/4।"
+},
+{
+"TopicName": "a cosx + b sinx = c",
+"Explanation": "a cosx + b sinx = c আকারের সমীকরণ সমাধানে উভয় পক্ষকে √(a²+b²) দ্বারা ভাগ করতে হয়। এরপর expression-টি cos(x-α) = cosβ বা sin(x+α) = sinβ আকারে রূপান্তর করা হয়।"
+},
+{
+"TopicName": "√3cosx + sinx = √2 Example",
+"Explanation": "√3cosx + sinx = √2 হলে √(3+1)=2 দ্বারা ভাগ করলে (√3/2)cosx + (1/2)sinx = √2/2। তাই cos(x-π/6)=cosπ/4। সুতরাং x = 2nπ + 5π/12 অথবা x = 2nπ - π/12।"
+},
+{
+"TopicName": "Bounded Solution",
+"Explanation": "যখন নির্দিষ্ট interval দেওয়া থাকে, যেমন 0 ≤ x ≤ 2π, তখন আগে সাধারণ সমাধান বের করতে হয়। এরপর n = 0, ±1, ±2 ইত্যাদি বসিয়ে interval-এর ভেতরের মানগুলো নির্বাচন করতে হয়।"
+},
+{
+"TopicName": "Bounded Solution-এর কৌশল",
+"Explanation": "সাধারণ সমাধান থেকে সব মান গ্রহণ করা যাবে না। শুধুমাত্র প্রশ্নে দেওয়া সীমা বা interval-এর ভেতরে যেসব x-এর মান পড়ে, সেগুলোই চূড়ান্ত উত্তর হবে।"
+}
+]
+},
+{
+"Chapter": "স্থিতিবিদ্যা",
+"Topic": [
+{
+"TopicName": "স্থিতিবিদ্যা",
+"Explanation": "যখন কোনো জড় বস্তুর ওপর একাধিক বল ক্রিয়াশীল থাকা সত্ত্বেও বস্তুটি স্থির থাকে, তখন বলগুলোর সাম্যাবস্থা নিয়ে যে আলোচনা করা হয়, তাকে স্থিতিবিদ্যা বলে।"
+},
+{
+"TopicName": "Parallelogram Law of Forces",
+"Explanation": "কোনো বিন্দুতে একই সময়ে P ও Q দুইটি বল ক্রিয়া করলে এবং তাদের মধ্যবর্তী কোণ α হলে, তাদের লব্ধি R = √(P^2 + Q^2 + 2PQcosα)।"
+},
+{
+"TopicName": "লব্ধির দিক",
+"Explanation": "দুইটি বল P ও Q-এর লব্ধি R যদি P বলের সঙ্গে θ কোণ উৎপন্ন করে, তবে tanθ = Qsinα/(P + Qcosα)। এখানে α হলো P ও Q বলের মধ্যবর্তী কোণ।"
+},
+{
+"TopicName": "সর্বোচ্চ লব্ধি",
+"Explanation": "দুটি বল একই দিকে ক্রিয়া করলে তাদের মধ্যবর্তী কোণ α = 0° হয়। তখন সর্বোচ্চ লব্ধি Rmax = P + Q।"
+},
+{
+"TopicName": "সর্বনিম্ন লব্ধি",
+"Explanation": "দুটি বল বিপরীত দিকে ক্রিয়া করলে তাদের মধ্যবর্তী কোণ α = 180° হয়। তখন সর্বনিম্ন লব্ধি Rmin = |P - Q|।"
+},
+{
+"TopicName": "লম্বভাবে ক্রিয়াশীল দুই বল",
+"Explanation": "দুটি বল পরস্পর লম্ব হলে α = 90°। তখন লব্ধি R = √(P^2 + Q^2) এবং tanθ = Q/P।"
+},
+{
+"TopicName": "Parallelogram Law Example",
+"Explanation": "দুই বলের সর্বোচ্চ লব্ধি 14 N এবং সর্বনিম্ন লব্ধি 2 N হলে P+Q=14 এবং P-Q=2। তাই P=8 N, Q=6 N। 90° কোণে লব্ধি R = √(8^2+6^2)=10 N।"
+},
+{
+"TopicName": "বলের উপাংশ",
+"Explanation": "একটি বলকে নির্দিষ্ট দুই দিকে ভাগ করলে যে দুইটি বল পাওয়া যায়, তাদের ঐ বলের উপাংশ বলে। উপাংশের সাহায্যে বলের প্রভাব সহজে বিশ্লেষণ করা যায়।"
+},
+{
+"TopicName": "Resolution of Forces",
+"Explanation": "R বলের দুইটি উপাংশ P ও Q যদি যথাক্রমে α ও β কোণ তৈরি করে, তবে P = Rsinβ/sin(α+β) এবং Q = Rsinα/sin(α+β)।"
+},
+{
+"TopicName": "লম্বাংশ উপপাদ্য",
+"Explanation": "কোনো নির্দিষ্ট দিকে একবিন্দুতে ক্রিয়ারত একাধিক বলের লম্বাংশের বীজগাণিতিক যোগফল, ঐ একই দিকে তাদের লব্ধির লম্বাংশের সমান।"
+},
+{
+"TopicName": "Resolved Parts Formula",
+"Explanation": "একাধিক বল P1, P2, P3 বিভিন্ন কোণে ক্রিয়া করলে, Rcosθ = P1cosα1 + P2cosα2 + P3cosα3 + ... এবং Rsinθ = P1sinα1 + P2sinα2 + P3sinα3 + ...।"
+},
+{
+"TopicName": "Lami's Theorem",
+"Explanation": "একটি বিন্দুতে তিনটি coplanar বল সাম্যাবস্থায় থাকলে, প্রতিটি বলের মান অপর দুই বলের মধ্যবর্তী কোণের sine-এর সমানুপাতিক হয়। সূত্র: P/sinα = Q/sinβ = R/sinγ।"
+},
+{
+"TopicName": "Lami's Theorem-এ কোণ নির্বাচন",
+"Explanation": "Lami's theorem-এ P-এর নিচে বসবে Q ও R-এর মধ্যবর্তী কোণের sine, Q-এর নিচে বসবে R ও P-এর মধ্যবর্তী কোণের sine এবং R-এর নিচে বসবে P ও Q-এর মধ্যবর্তী কোণের sine।"
+},
+{
+"TopicName": "Force Triangle",
+"Explanation": "যদি তিনটি বল কোনো triangle-এর তিনটি বাহু দ্বারা একই ক্রমে মান ও দিকসহ প্রকাশ করা যায়, তবে বল তিনটি সাম্যাবস্থা গঠন করে। এটিকে force triangle law বলে।"
+},
+{
+"TopicName": "Lami's Theorem Example",
+"Explanation": "P ও Q-এর মধ্যবর্তী কোণ 120°, Q ও R-এর মধ্যবর্তী কোণ 150° হলে R ও P-এর মধ্যবর্তী কোণ 90°। Lami's theorem অনুযায়ী P:Q = sin150°°° = 1:2:√3।"
+},
+{
+"TopicName": "সদৃশ সমান্তরাল বল",
+"Explanation": "দুটি সমান্তরাল বল একই দিকে ক্রিয়া করলে তাদের সদৃশ সমান্তরাল বল বলে। এদের লব্ধি R = P + Q এবং লব্ধি দুই বলের প্রয়োগবিন্দুর মাঝখানে ক্রিয়া করে।"
+},
+{
+"TopicName": "সদৃশ সমান্তরাল বলের শর্ত",
+"Explanation": "দুটি সদৃশ সমান্তরাল বল P ও Q যদি A ও B বিন্দুতে ক্রিয়া করে এবং লব্ধি C বিন্দুতে ক্রিয়া করে, তবে P·AC = Q·BC।"
+},
+{
+"TopicName": "অসদৃশ সমান্তরাল বল",
+"Explanation": "দুটি সমান্তরাল বল বিপরীত দিকে ক্রিয়া করলে তাদের অসদৃশ সমান্তরাল বল বলে। যদি P > Q হয়, তবে লব্ধি R = P - Q এবং এটি বড় বলের বাইরের দিকে ক্রিয়া করে।"
+},
+{
+"TopicName": "অসদৃশ সমান্তরাল বলের শর্ত",
+"Explanation": "অসদৃশ সমান্তরাল বলের ক্ষেত্রেও P·AC = Q·BC শর্ত প্রযোজ্য। তবে লব্ধির অবস্থান বড় বলের বাইরের দিকে হয়।"
+},
+{
+"TopicName": "Parallel Forces Example",
+"Explanation": "প্রথম ক্ষেত্রে P·AC = Q·BC এবং দ্বিতীয় ক্ষেত্রে P'·AC = Q'·BC। তাই AC/BC = Q/P = Q'/P'। ফলে P/P' = Q/Q' প্রমাণিত হয়।"
+},
+{
+"TopicName": "বলের ভ্রামক",
+"Explanation": "কোনো স্থির বিন্দুর সাপেক্ষে বলের ঘূর্ণন প্রবণতাকে বলের ভ্রামক বলে। ভ্রামক = বল × ঐ বিন্দু থেকে বলের ক্রিয়ারেখার লম্ব দূরত্ব। সূত্র: M = P × d।"
+},
+{
+"TopicName": "Moment of a Force",
+"Explanation": "Moment of a force কোনো বস্তুকে নির্দিষ্ট বিন্দুর চারদিকে ঘোরানোর প্রবণতা প্রকাশ করে। বল যত বেশি বা লম্ব দূরত্ব যত বেশি, moment তত বেশি হয়।"
+},
+{
+"TopicName": "Couple",
+"Explanation": "দুটি সমান, বিপরীতমুখী এবং ভিন্ন ক্রিয়ারেখায় ক্রিয়াশীল সমান্তরাল বল একসঙ্গে একটি couple বা বল-যুগল তৈরি করে।"
+},
+{
+"TopicName": "Couple-এর ভ্রামক",
+"Explanation": "Couple-এর মোট moment = যেকোনো একটি বল × দুই বলের ক্রিয়ারেখার মধ্যবর্তী লম্ব দূরত্ব। Couple শুধু ঘূর্ণন সৃষ্টি করে, সরল স্থানান্তর সৃষ্টি করে না।"
+},
+{
+"TopicName": "সাম্যাবস্থার Moment শর্ত",
+"Explanation": "কোনো বস্তু সাম্যাবস্থায় থাকলে নির্দিষ্ট বিন্দুর সাপেক্ষে clockwise moment এবং anticlockwise moment সমান হয়। অর্থাৎ মোট moment শূন্য: ΣM = 0।"
+},
+{
+"TopicName": "খুঁটি ও সুতার টান সংক্রান্ত সমস্যা",
+"Explanation": "এই ধরনের সমস্যায় সাধারণত একটি রড বা সুতা দুই খুঁটির ওপর থাকে বা কোনো ওজন ঝুলে থাকে। সমাধানের জন্য free body diagram এঁকে বলের উপাংশ বা moment-এর সমীকরণ তৈরি করতে হয়।"
+},
+{
+"TopicName": "Rod Balance Method",
+"Explanation": "একটি রড horizontal অবস্থায় রাখতে হলে pivot বা খুঁটির সাপেক্ষে বাম দিকের moment এবং ডান দিকের moment সমান হতে হবে।"
+},
+{
+"TopicName": "Rod Balance Example",
+"Explanation": "৬ মিটার রডের দুই প্রান্তে ৩ kg ও ৫ kg ওজন ঝুললে, A থেকে x মিটার দূরে খুঁটি ধরলে BC = 6-x। সাম্যাবস্থায় 3x = 5(6-x)। তাই x = 3.75 m।"
+},
+{
+"TopicName": "সাধারণ বিন্দুর সাপেক্ষে বলের সাম্যাবস্থা",
+"Explanation": "কোনো সাধারণ বিন্দুর সাপেক্ষে কয়েকটি বল সাম্যাবস্থায় থাকলে geometry-এর অনুপাত, কোণ এবং triangle relation ব্যবহার করে বলগুলোর মান নির্ণয় করা হয়।"
+},
+{
+"TopicName": "জ্যামিতিক ধর্মের প্রয়োগ",
+"Explanation": "ত্রিভুজের circumcenter, incenter বা orthocenter-এ বল ক্রিয়া করলে sine rule, side ratio বা angle relation ব্যবহার করে বলের অনুপাত নির্ণয় করা যায়।"
+},
+{
+"TopicName": "Triangle-based Force Ratio",
+"Explanation": "অনেক statics problem-এ বলের অনুপাত triangle-এর বাহুর অনুপাতের সমান হয়। যেমন P:Q = a:b অথবা sine rule অনুযায়ী কোণের sine-এর অনুপাত ব্যবহার করা হয়।"
+}
+]
+},
+{
+"Chapter": "সমতল বস্তুকণার গতি",
+"Topic": [
+{
+"TopicName": "সমতল বস্তুকণার গতি",
+"Explanation": "সমতল বস্তুকণার গতি অধ্যায়ে কোনো বস্তুর গতি, বেগ, ত্বরণ, প্রক্ষেপণ, আপেক্ষিক বেগ এবং বলবিদ্যার বিভিন্ন প্রয়োগ আলোচনা করা হয়।"
+},
+{
+"TopicName": "সমত্বরণে গতি",
+"Explanation": "যখন কোনো বস্তু সরলরেখায় সমান ত্বরণে চলে, তখন তাকে সমত্বরণে গতি বলে। এই ক্ষেত্রে বেগ প্রতি একক সময়ে সমান হারে পরিবর্তিত হয়।"
+},
+{
+"TopicName": "সমত্বরণে গতির সূত্র",
+"Explanation": "সমত্বরণে গতির মৌলিক সূত্রগুলো হলো: v = u + at, s = ut + 1/2 at^2, v^2 = u^2 + 2as এবং s = [(u+v)/2]t। এখানে u = আদিবেগ, v = শেষবেগ, a = ত্বরণ, t = সময় এবং s = দূরত্ব।"
+},
+{
+"TopicName": "t-তম সেকেন্ডে অতিক্রান্ত দূরত্ব",
+"Explanation": "সমত্বরণে চলমান কোনো বস্তুর t-তম সেকেন্ডে অতিক্রান্ত দূরত্বের সূত্র হলো s_t = u + 1/2 a(2t - 1)। বস্তু মন্দনে চললে a-এর জায়গায় -a বসাতে হয়।"
+},
+{
+"TopicName": "Gravity-এর অধীনে গতি",
+"Explanation": "বস্তু খাড়া নিচের দিকে পড়লে ত্বরণ a-এর জায়গায় g এবং দূরত্ব s-এর জায়গায় h ব্যবহার করা হয়। এখানে g হলো অভিকর্ষজ ত্বরণ।"
+},
+{
+"TopicName": "সমত্বরণে গতি Example",
+"Explanation": "একটি ট্রেন স্থির অবস্থা থেকে ৫ম সেকেন্ডে ১২ m যায়। এখানে u=0, t=5। সূত্র s_t = u + 1/2 a(2t-1) থেকে 12 = 1/2 a(9), তাই a = 8/3 = 2.67 ms^-2।"
+},
+{
+"TopicName": "গড় বেগ",
+"Explanation": "মোট অতিক্রান্ত দূরত্বকে মোট সময় দ্বারা ভাগ করলে গড় বেগ পাওয়া যায়। সমত্বরণে চললে গড় বেগ = (u+v)/2।"
+},
+{
+"TopicName": "ক্রমাগত সমান সময়ে দূরত্ব",
+"Explanation": "স্থির অবস্থা থেকে সমত্বরণে চলমান বস্তু পরপর সমান সময়ে যে দূরত্ব অতিক্রম করে, তাদের অনুপাত হয় 1 : 3 : 5 : 7 : ...।"
+},
+{
+"TopicName": "পরপর সময়ে অতিক্রান্ত দূরত্ব",
+"Explanation": "যদি কোনো বস্তু প্রথম t1 সময়ে s1 এবং পরবর্তী t2 সময়ে s2 দূরত্ব অতিক্রম করে, তবে সমত্বরণের সূত্র ব্যবহার করে আলাদা equation তৈরি করে u ও a নির্ণয় করতে হয়।"
+},
+{
+"TopicName": "আপেক্ষিক বেগ",
+"Explanation": "দুটি গতিশীল বস্তুর একটি বস্তুর সাপেক্ষে অপরটির বেগকে আপেক্ষিক বেগ বলে। A-এর সাপেক্ষে B-এর আপেক্ষিক বেগ হলো v_BA = v_B - v_A।"
+},
+{
+"TopicName": "Relative Velocity Rule",
+"Explanation": "আপেক্ষিক বেগ নির্ণয়ে যার সাপেক্ষে বেগ বের করতে বলা হয়, তার বেগ বিয়োগ করতে হয়। যেমন A-এর সাপেক্ষে B-এর বেগ = B-এর বেগ - A-এর বেগ।"
+},
+{
+"TopicName": "বৃষ্টি ও ছাতা সমস্যা",
+"Explanation": "বৃষ্টি খাড়া নিচে পড়লে এবং মানুষ অনুভূমিকভাবে চললে ছাতা ধরার কোণ নির্ণয়ে tanθ = v_man/v_rain সূত্র ব্যবহার করা হয়। এখানে θ হলো উল্লম্বের সঙ্গে ছাতার কোণ।"
+},
+{
+"TopicName": "Rain-Man Example",
+"Explanation": "বৃষ্টি 6 ms^-1 বেগে নিচে পড়ে এবং মানুষ 8 ms^-1 বেগে হাঁটে। তাই tanθ = 8/6 = 4/3। সুতরাং θ = tan^-1(4/3) ≈ 53.13°।"
+},
+{
+"TopicName": "নদী-নৌকা সমস্যা",
+"Explanation": "নদীর প্রস্থ d, স্রোতের বেগ u এবং নৌকার বেগ v হলে নৌকার গতির দিক ও স্রোতের উপর ভিত্তি করে পারাপারের সময় ও সরণ নির্ণয় করা হয়।"
+},
+{
+"TopicName": "যেকোনো দিকে নদী পারাপারের সময়",
+"Explanation": "নৌকার বেগ v এবং স্রোতের সঙ্গে নৌকার কোণ α হলে নদী পার হওয়ার সময় t = d/(v sinα)। এখানে d হলো নদীর প্রস্থ।"
+},
+{
+"TopicName": "সর্বনিম্ন সময়ে নদী পারাপার",
+"Explanation": "নদী সর্বনিম্ন সময়ে পার হতে হলে নৌকাকে সোজাসুজি অপর পাড়ের দিকে চালাতে হয়। তখন α = 90° এবং সময় t_min = d/v।"
+},
+{
+"TopicName": "সর্বনিম্ন দূরত্বে নদী পারাপার",
+"Explanation": "সোজাসুজি অপর পাড়ে পৌঁছাতে হলে লব্ধি বেগ নদীর পাড়ের লম্ব দিকে হতে হবে। তখন cosα = -u/v, লব্ধি বেগ w = √(v^2-u^2) এবং সময় t = d/√(v^2-u^2)।"
+},
+{
+"TopicName": "প্রক্ষেপক",
+"Explanation": "কোনো বস্তুকে অনুভূমিকের সঙ্গে α কোণে u আদিবেগে নিক্ষেপ করলে তাকে প্রক্ষেপক বা projectile বলে। এর গতিপথ একটি পরাবৃত্ত।"
+},
+{
+"TopicName": "প্রক্ষেপকের উড্ডয়নকাল",
+"Explanation": "প্রক্ষেপকের মোট উড্ডয়নকাল বা বিচরণকাল T = 2u sinα/g। এখানে u = আদিবেগ, α = নিক্ষেপ কোণ এবং g = অভিকর্ষজ ত্বরণ।"
+},
+{
+"TopicName": "প্রক্ষেপকের সর্বোচ্চ উচ্চতা",
+"Explanation": "প্রক্ষেপকের সর্বোচ্চ উচ্চতা H = u^2 sin^2α/(2g)। সর্বোচ্চ উচ্চতায় উল্লম্ব বেগ শূন্য হয়।"
+},
+{
+"TopicName": "প্রক্ষেপকের অনুভূমিক পাল্লা",
+"Explanation": "প্রক্ষেপকের অনুভূমিক পাল্লা R = u^2 sin2α/g। নিক্ষেপ কোণ 45° হলে পাল্লা সর্বোচ্চ হয় এবং R_max = u^2/g।"
+},
+{
+"TopicName": "Projectile Trajectory",
+"Explanation": "প্রক্ষেপকের গতিপথের সমীকরণ হলো y = x tanα - gx^2/(2u^2 cos^2α)। এটি একটি parabola নির্দেশ করে।"
+},
+{
+"TopicName": "Projectile Example",
+"Explanation": "u = 39.2 ms^-1 এবং α = 30° হলে সর্বোচ্চ উচ্চতা H = u^2 sin^2α/(2g) = 19.6 m। অনুভূমিক পাল্লা R = u^2 sin60°/g ≈ 135.79 m।"
+},
+{
+"TopicName": "খাড়া উপরের দিকে গতি",
+"Explanation": "কোনো বস্তুকে ভূমি থেকে খাড়া উপরের দিকে u বেগে নিক্ষেপ করলে সেটি মন্দিত হয়ে সর্বোচ্চ উচ্চতায় পৌঁছে, তারপর আবার নিচে নামে।"
+},
+{
+"TopicName": "সর্বোচ্চ উচ্চতায় পৌঁছানোর সময়",
+"Explanation": "খাড়া উপরের দিকে নিক্ষিপ্ত বস্তু সর্বোচ্চ উচ্চতায় পৌঁছাতে সময় নেয় t = u/g। ঐ সময় বস্তুটির বেগ শূন্য হয়।"
+},
+{
+"TopicName": "খাড়া গতিতে সর্বোচ্চ উচ্চতা",
+"Explanation": "ভূমি থেকে খাড়া উপরে u বেগে নিক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা H = u^2/(2g)।"
+},
+{
+"TopicName": "খাড়া গতিতে মোট উড্ডয়নকাল",
+"Explanation": "ভূমি থেকে খাড়া উপরে নিক্ষিপ্ত বস্তু আবার ভূমিতে ফিরে আসতে মোট সময় নেয় T = 2u/g।"
+},
+{
+"TopicName": "একই উচ্চতা দুইবার অতিক্রম",
+"Explanation": "কোনো বস্তু একই উচ্চতা h দুইবার t1 ও t2 সময়ে অতিক্রম করলে t1 + t2 = 2u/g এবং t1t2 = 2h/g।"
+},
+{
+"TopicName": "Velocity-Time Graph",
+"Explanation": "Velocity-time graph বা v-t graph-এ রেখার slope ত্বরণ বা মন্দন নির্দেশ করে এবং graph-এর নিচের area অতিক্রান্ত দূরত্ব নির্দেশ করে।"
+},
+{
+"TopicName": "V-T Graph থেকে ত্বরণ",
+"Explanation": "Velocity-time graph-এর slope = পরিবর্তিত বেগ / পরিবর্তিত সময়। তাই slope ধনাত্মক হলে ত্বরণ এবং ঋণাত্মক হলে মন্দন বোঝায়।"
+},
+{
+"TopicName": "V-T Graph থেকে দূরত্ব",
+"Explanation": "Velocity-time graph-এর নিচের মোট ক্ষেত্রফল বস্তুর অতিক্রান্ত দূরত্ব নির্দেশ করে। Triangle বা trapezium-এর area formula ব্যবহার করে দূরত্ব বের করা যায়।"
+},
+{
+"TopicName": "Maximum Velocity in V-T Graph",
+"Explanation": "কোনো বস্তু f ত্বরণে চলার পর f' মন্দনে থেমে গেলে এবং মোট সময় t হলে সর্বোচ্চ বেগ v_max = [ff'/(f+f')]t।"
+},
+{
+"TopicName": "Total Distance in V-T Graph",
+"Explanation": "ত্বরণ f এবং মন্দন f' হলে মোট সময় t-তে অতিক্রান্ত দূরত্ব s = 1/2 × v_max × t = 1/2[ff'/(f+f')]t^2।"
+},
+{
+"TopicName": "Resistance বা Penetration Problem",
+"Explanation": "বুলেট কোনো তক্তা বা দেয়ালে প্রবেশ করলে বেগ কমে যায়। এ ধরনের problem সমাধানে v^2 = u^2 - 2as সূত্র ব্যবহার করা হয়।"
+},
+{
+"TopicName": "Bullet Penetration Shortcut",
+"Explanation": "বুলেট x দূরত্ব প্রবেশ করার পর যদি তার বেগ আদিবেগের 1/n অংশ হয়, তবে থামার আগে অতিরিক্ত দূরত্ব s' = x/(n^2 - 1)।"
+},
+{
+"TopicName": "Bullet Penetration Example",
+"Explanation": "একটি বুলেট 3 cm তক্তা ভেদ করার পর তার বেগ অর্ধেক হয়। এখানে x=3 cm এবং n=2। তাই অতিরিক্ত দূরত্ব s' = 3/(2^2-1) = 1 cm।"
+}
+]
+}
+]

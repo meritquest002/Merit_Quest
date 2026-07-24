@@ -1,0 +1,949 @@
+[
+    {"Title": "উচ্চতর গণিত ১ম পত্র"},
+{
+"Chapter": "ম্যাট্রিক্স ও নির্ণায়ক",
+"Topic": [
+{
+"TopicName": "ম্যাট্রিক্সের যোগ ও বিয়োগ",
+"Explanation": "দুটি ম্যাট্রিক্সের যোগ বা বিয়োগ তখনই সম্ভব, যখন তাদের order বা মাত্রা একই হয়। যদি A = [aij] এবং B = [bij] হয়, তবে A + B = [aij + bij] এবং A - B = [aij - bij]। অর্থাৎ corresponding elements যোগ বা বিয়োগ করতে হয়।"
+},
+{
+"TopicName": "Scalar Multiplication",
+"Explanation": "কোনো ম্যাট্রিক্স A-কে scalar k দ্বারা গুণ করলে A-এর প্রতিটি element-কে k দ্বারা গুণ করতে হয়। অর্থাৎ kA = [k × aij]।"
+},
+{
+"TopicName": "ম্যাট্রিক্সের সমতা",
+"Explanation": "দুটি ম্যাট্রিক্স সমান হবে যদি তাদের order একই হয় এবং corresponding elements সমান হয়। অর্থাৎ A = B হলে aij = bij হবে।"
+},
+{
+"TopicName": "ম্যাট্রিক্সের সাধারণ অপারেশন",
+"Explanation": "যদি 3A - 2B + X = 0 হয়, তবে X = 2B - 3A। এ ধরনের সমস্যায় আগে scalar multiplication করতে হয়, তারপর corresponding elements বিয়োগ বা যোগ করতে হয়।"
+},
+{
+"TopicName": "ম্যাট্রিক্স গুণনের শর্ত",
+"Explanation": "দুটি ম্যাট্রিক্স A ও B-এর গুণফল AB সম্ভব হবে যদি A-এর column সংখ্যা B-এর row সংখ্যার সমান হয়। যদি A-এর order m × n এবং B-এর order n × p হয়, তবে AB-এর order হবে m × p।"
+},
+{
+"TopicName": "Matrix Multiplication Rule",
+"Explanation": "ম্যাট্রিক্স গুণনে AB-এর প্রতিটি element পাওয়া যায় A-এর row এবং B-এর column-এর corresponding elements গুণ করে যোগ করলে। একে row-by-column method বলে।"
+},
+{
+"TopicName": "ম্যাট্রিক্স বহুপদী",
+"Explanation": "যদি f(x) = x^2 - 5x - 2 হয়, তবে matrix A-এর জন্য f(A) = A^2 - 5A - 2I। এখানে I হলো A-এর সমমাত্রার identity matrix।"
+},
+{
+"TopicName": "Identity Matrix",
+"Explanation": "Identity matrix হলো এমন square matrix যার প্রধান কর্ণের element 1 এবং বাকি element 0। যেমন 2 × 2 identity matrix I2 = [[1, 0], [0, 1]]।"
+},
+{
+"TopicName": "Zero Matrix",
+"Explanation": "যে ম্যাট্রিক্সের সব element 0, তাকে zero matrix বলে। কোনো matrix polynomial-এর মান সব element 0 হলে ফলাফল zero matrix হয়।"
+},
+{
+"TopicName": "Transpose Matrix",
+"Explanation": "কোনো ম্যাট্রিক্সের row-গুলোকে column এবং column-গুলোকে row-তে রূপান্তর করলে যে ম্যাট্রিক্স পাওয়া যায়, তাকে transpose matrix বলে। A-এর transpose লেখা হয় A^T।"
+},
+{
+"TopicName": "Symmetric Matrix",
+"Explanation": "যদি কোনো square matrix A-এর জন্য A^T = A হয়, তবে A-কে symmetric matrix বলে। এতে principal diagonal-এর বিপরীত element-গুলো সমান হয়, অর্থাৎ aij = aji।"
+},
+{
+"TopicName": "Skew-Symmetric Matrix",
+"Explanation": "যদি কোনো square matrix A-এর জন্য A^T = -A হয়, তবে A-কে skew-symmetric matrix বলে। এতে principal diagonal-এর সব element 0 হয় এবং aij = -aji হয়।"
+},
+{
+"TopicName": "Orthogonal Matrix",
+"Explanation": "যদি কোনো square matrix A-এর জন্য A × A^T = A^T × A = I হয়, তবে A-কে orthogonal matrix বলে। Orthogonal matrix প্রমাণ করতে সাধারণত A × A^T = I দেখানো হয়।"
+},
+{
+"TopicName": "Idempotent Matrix",
+"Explanation": "যদি কোনো square matrix A-এর জন্য A^2 = A হয়, তবে A-কে idempotent matrix বা সমঘাতি ম্যাট্রিক্স বলে।"
+},
+{
+"TopicName": "Nilpotent Matrix",
+"Explanation": "যদি কোনো square matrix A-এর জন্য A^n = O হয়, যেখানে n একটি স্বাভাবিক সংখ্যা, তবে A-কে nilpotent matrix বলে। এখানে n-কে nilpotent index বলা হয়।"
+},
+{
+"TopicName": "Involutary Matrix",
+"Explanation": "যদি কোনো square matrix A-এর জন্য A^2 = I হয়, তবে A-কে involutary matrix বলে। অর্থাৎ matrix-টি নিজে নিজে গুণ করলে identity matrix পাওয়া যায়।"
+},
+{
+"TopicName": "Conjugate Matrix",
+"Explanation": "Complex number যুক্ত কোনো matrix-এর প্রতিটি element-এর imaginary part-এর চিহ্ন পরিবর্তন করলে যে matrix পাওয়া যায়, তাকে conjugate matrix বলে। একে Ā দ্বারা প্রকাশ করা হয়।"
+},
+{
+"TopicName": "Determinant",
+"Explanation": "Square matrix-এর সঙ্গে সম্পর্কিত একটি scalar মানকে determinant বলে। Determinant সাধারণত |A| বা det(A) দ্বারা প্রকাশ করা হয়। এটি matrix singular না non-singular তা নির্ণয়ে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Determinant-এর Transpose ধর্ম",
+"Explanation": "কোনো determinant-এর row-কে column বা column-কে row-তে রূপান্তর করলে determinant-এর মান পরিবর্তিত হয় না। অর্থাৎ det(A) = det(A^T)।"
+},
+{
+"TopicName": "Determinant-এ Row বা Column বিনিময়",
+"Explanation": "Determinant-এর দুটি row বা দুটি column পরস্পর স্থান বিনিময় করলে determinant-এর মানের চিহ্ন পরিবর্তিত হয়।"
+},
+{
+"TopicName": "Identical Row বা Column",
+"Explanation": "কোনো determinant-এর দুটি row বা column একই হলে determinant-এর মান 0 হয়।"
+},
+{
+"TopicName": "Row বা Column Operation",
+"Explanation": "Determinant-এর কোনো row বা column-এর সঙ্গে অন্য row বা column-এর গুণিতক যোগ বা বিয়োগ করলে determinant-এর মান অপরিবর্তিত থাকে। যেমন R1' = R1 ± kR2 অথবা C1' = C1 ± kC2।"
+},
+{
+"TopicName": "Determinant Expansion Trick",
+"Explanation": "Determinant সহজে নির্ণয়ের জন্য কোনো row বা column-এ সর্বাধিক zero তৈরি করার চেষ্টা করতে হয়। এরপর ঐ row বা column ধরে expansion করলে হিসাব সহজ হয়।"
+},
+{
+"TopicName": "Vandermonde Type Determinant",
+"Explanation": "যদি determinant হয় |1 1 1; a b c; a^2 b^2 c^2|, তবে এর মান (a-b)(b-c)(c-a)। Column operation ব্যবহার করে এই রূপ সহজে প্রমাণ করা যায়।"
+},
+{
+"TopicName": "উৎপাদক বিশ্লেষণ পদ্ধতি",
+"Explanation": "Determinant proof-এ RHS-এর factor যেমন (a-b), (b-c), (c-a), (abc-1) দেখে operation নির্বাচন করতে হয়। Board exam-এ determinant proof-এর জন্য এটি খুব গুরুত্বপূর্ণ কৌশল।"
+},
+{
+"TopicName": "Cyclic Expression",
+"Explanation": "a → b → c → a ধরনের expression-কে cyclic expression বলে। Determinant proof-এ cyclic form চিনতে পারলে factorization সহজ হয়।"
+},
+{
+"TopicName": "Minor",
+"Explanation": "কোনো determinant-এর element aij যে row ও column-এ থাকে, সেই row ও column বাদ দিলে যে sub-determinant পাওয়া যায়, তার মানকে ঐ element-এর minor বলে। একে Mij দ্বারা প্রকাশ করা হয়।"
+},
+{
+"TopicName": "Cofactor",
+"Explanation": "চিহ্নসহ minor-কে cofactor বলে। aij element-এর cofactor Aij = (-1)^(i+j) × Mij। Cofactor expansion determinant নির্ণয়ে ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Cofactor Sign Chart",
+"Explanation": "3 × 3 determinant-এর cofactor sign chart হলো [[+, -, +], [-, +, -], [+, -, +]]। অর্থাৎ position অনুযায়ী minor-এর সামনে + বা - বসে।"
+},
+{
+"TopicName": "Singular Matrix",
+"Explanation": "যদি কোনো square matrix A-এর determinant শূন্য হয়, অর্থাৎ |A| = 0, তবে A-কে singular matrix বলে। Singular matrix-এর inverse থাকে না।"
+},
+{
+"TopicName": "Non-Singular Matrix",
+"Explanation": "যদি কোনো square matrix A-এর determinant শূন্য না হয়, অর্থাৎ |A| ≠ 0, তবে A-কে non-singular matrix বলে। কেবল non-singular matrix-এর inverse থাকে।"
+},
+{
+"TopicName": "Adjoint Matrix",
+"Explanation": "কোনো square matrix A-এর প্রতিটি element-এর cofactor নিয়ে যে cofactor matrix পাওয়া যায়, সেটির transpose-কে adjoint matrix বলে। একে adj(A) দ্বারা প্রকাশ করা হয়।"
+},
+{
+"TopicName": "Inverse Matrix",
+"Explanation": "যদি |A| ≠ 0 হয়, তবে A-এর inverse হলো A^-1 = (1/|A|) × adj(A)। Inverse matrix ব্যবহার করে simultaneous equation সমাধান করা যায়।"
+},
+{
+"TopicName": "2 × 2 Inverse Shortcut",
+"Explanation": "যদি A = [[a, b], [c, d]] হয়, তবে |A| = ad - bc এবং A^-1 = 1/(ad-bc) × [[d, -b], [-c, a]]। এখানে শর্ত হলো ad - bc ≠ 0।"
+},
+{
+"TopicName": "Cramer's Rule",
+"Explanation": "তিন চলকের linear equation সমাধানে Cramer's rule ব্যবহৃত হয়। যদি main determinant D ≠ 0 হয়, তবে x = Dx/D, y = Dy/D এবং z = Dz/D।"
+},
+{
+"TopicName": "Main Determinant",
+"Explanation": "সমীকরণগুলোর চলকের coefficient নিয়ে যে determinant গঠিত হয়, তাকে main determinant D বলে। যেমন ax + by + cz = d হলে coefficient a, b, c দিয়ে D তৈরি হয়।"
+},
+{
+"TopicName": "Dx, Dy, Dz",
+"Explanation": "Cramer's rule-এ Dx পেতে D-এর x-column ধ্রুবক column দ্বারা প্রতিস্থাপন করা হয়। একইভাবে Dy ও Dz পেতে y-column ও z-column ধ্রুবক column দ্বারা প্রতিস্থাপন করতে হয়।"
+},
+{
+"TopicName": "Inverse Matrix Method",
+"Explanation": "সমীকরণ জোটকে matrix আকারে AX = B লেখা যায়। এখানে A হলো coefficient matrix, X হলো variable matrix এবং B হলো constant matrix। সমাধান: X = A^-1B।"
+},
+{
+"TopicName": "Trace of Matrix",
+"Explanation": "কোনো square matrix-এর principal diagonal-এর element-গুলোর যোগফলকে trace বলে। সূত্র: Tr(A) = Σaii। যেমন principal diagonal যদি p^2-2, 3p, -5 হয়, তবে trace = (p^2-2) + 3p - 5।"
+},
+{
+"TopicName": "Matrix Word Problem",
+"Explanation": "বাস্তবধর্মী matrix problem সমাধানে প্রথমে চলক ধরে equation তৈরি করতে হয়। এরপর Cramer's rule বা inverse matrix method ব্যবহার করে চলকের মান বের করতে হয়।"
+}
+]
+},
+{
+"Chapter": "সরলরেখা",
+"Topic": [
+{
+"TopicName": "Cartesian ও Polar Coordinates",
+"Explanation": "Cartesian coordinate হলো (x, y) এবং polar coordinate হলো (r, θ)। এদের সম্পর্ক: x = r cosθ, y = r sinθ, r = √(x² + y²) এবং θ = tan⁻¹|y/x|।"
+},
+{
+"TopicName": "Quadrant অনুযায়ী θ নির্ণয়",
+"Explanation": "Polar coordinate-এ θ নির্ণয়ের সময় quadrant খুব গুরুত্বপূর্ণ। ১ম চতুর্ভাগে θ = tan⁻¹|y/x|, ২য় চতুর্ভাগে θ = π - tan⁻¹|y/x|, ৩য় চতুর্ভাগে θ = π + tan⁻¹|y/x| এবং ৪র্থ চতুর্ভাগে θ = 2π - tan⁻¹|y/x|।"
+},
+{
+"TopicName": "Polar Coordinate Example",
+"Explanation": "(-1, -√3) বিন্দুর জন্য r = √[(-1)² + (-√3)²] = 2। বিন্দুটি ৩য় চতুর্ভাগে, তাই θ = π + tan⁻¹(√3) = 4π/3। তাই polar coordinate হলো (2, 4π/3)।"
+},
+{
+"TopicName": "Distance Formula",
+"Explanation": "দুটি বিন্দু A(x1, y1) এবং B(x2, y2)-এর মধ্যবর্তী দূরত্ব AB = √[(x1 - x2)² + (y1 - y2)²]। এটি coordinate geometry-র সবচেয়ে গুরুত্বপূর্ণ সূত্রগুলোর একটি।"
+},
+{
+"TopicName": "Distance Formula-এর প্রয়োগ",
+"Explanation": "তিনটি বিন্দুর পারস্পরিক দূরত্ব বের করে triangle সমবাহু, সমদ্বিবাহু বা সমকোণী কিনা নির্ণয় করা যায়। চারটি বিন্দুর বাহু ও কর্ণের দূরত্ব বের করে parallelogram, rectangle, rhombus বা square প্রমাণ করা যায়।"
+},
+{
+"TopicName": "সমদ্বিবাহু সমকোণী Triangle",
+"Explanation": "যদি কোনো triangle-এ দুটি বাহু সমান হয়, তবে সেটি সমদ্বিবাহু। আবার যদি দুটি বাহুর বর্গের যোগফল তৃতীয় বাহুর বর্গের সমান হয়, তবে triangle-টি সমকোণী।"
+},
+{
+"TopicName": "Section Formula",
+"Explanation": "A(x1, y1) ও B(x2, y2) বিন্দুদ্বয়ের সংযোগ রেখাংশকে P(x, y) বিন্দু m1 অনুপাতে অন্তর্বিভক্ত করলে x = (m1x2 + m2x1)/(m1 + m2), y = (m1y2 + m2y1)/(m1 + m2)।"
+},
+{
+"TopicName": "External Section Formula",
+"Explanation": "A(x1, y1) ও B(x2, y2) বিন্দুদ্বয়ের সংযোগ রেখাংশকে P(x, y) বিন্দু m1 অনুপাতে বহির্বিভক্ত করলে x = (m1x2 - m2x1)/(m1 - m2), y = (m1y2 - m2y1)/(m1 - m2)।"
+},
+{
+"TopicName": "Midpoint Formula",
+"Explanation": "দুটি বিন্দু A(x1, y1) ও B(x2, y2)-এর মধ্যবিন্দু হলো ((x1 + x2)/2, (y1 + y2)/2)।"
+},
+{
+"TopicName": "Axis দ্বারা Division",
+"Explanation": "কোনো রেখাংশকে x-axis বিভক্ত করলে বিভাজন বিন্দুর y-coordinate 0 হয় এবং y-axis বিভক্ত করলে x-coordinate 0 হয়। এই শর্ত section formula-তে বসিয়ে অনুপাত বের করা যায়।"
+},
+{
+"TopicName": "Centroid",
+"Explanation": "ত্রিভুজের তিনটি শীর্ষ A(x1, y1), B(x2, y2), C(x3, y3) হলে centroid বা ভরকেন্দ্র G = ((x1+x2+x3)/3, (y1+y2+y3)/3)।"
+},
+{
+"TopicName": "Incenter",
+"Explanation": "ত্রিভুজের incenter হলো অন্তঃকেন্দ্র। যদি a, b, c যথাক্রমে A, B, C কোণের বিপরীত বাহুর দৈর্ঘ্য হয়, তবে I = ((ax1+bx2+cx3)/(a+b+c), (ay1+by2+cy3)/(a+b+c))।"
+},
+{
+"TopicName": "Centroid দিয়ে তৃতীয় শীর্ষ নির্ণয়",
+"Explanation": "ত্রিভুজের দুটি শীর্ষ ও centroid দেওয়া থাকলে centroid formula ব্যবহার করে তৃতীয় শীর্ষ বের করা যায়। যেমন G(1,4), A(2,7), B(-4,1) হলে তৃতীয় শীর্ষ C(5,4)।"
+},
+{
+"TopicName": "Triangle-এর ক্ষেত্রফল",
+"Explanation": "A(x1,y1), B(x2,y2), C(x3,y3) শীর্ষবিশিষ্ট triangle-এর ক্ষেত্রফল Δ = 1/2 |(x1y2 + x2y3 + x3y1) - (y1x2 + y2x3 + y3x1)|।"
+},
+{
+"TopicName": "Collinear Points",
+"Explanation": "তিনটি বিন্দু একই সরলরেখায় থাকলে তারা collinear। Coordinate geometry-তে তিনটি বিন্দু collinear হওয়ার শর্ত হলো triangle-এর ক্ষেত্রফল Δ = 0।"
+},
+{
+"TopicName": "Slope",
+"Explanation": "কোনো সরলরেখা x-axis-এর ধনাত্মক দিকের সঙ্গে θ কোণ উৎপন্ন করলে তার slope m = tanθ। দুটি বিন্দু (x1,y1) ও (x2,y2) দিয়ে slope m = (y2-y1)/(x2-x1)।"
+},
+{
+"TopicName": "Origin Passing Line",
+"Explanation": "যে সরলরেখা origin বা মূলবিন্দু দিয়ে যায় এবং slope m, তার সমীকরণ y = mx।"
+},
+{
+"TopicName": "Slope-Intercept Form",
+"Explanation": "যে সরলরেখার slope m এবং y-axis intercept c, তার সমীকরণ y = mx + c। এখানে c হলো y-axis-এ রেখাটি যে অংশ কর্তন করে।"
+},
+{
+"TopicName": "Point-Slope Form",
+"Explanation": "কোনো রেখা (x1, y1) বিন্দু দিয়ে যায় এবং slope m হলে রেখার সমীকরণ y - y1 = m(x - x1)।"
+},
+{
+"TopicName": "Two-Point Form",
+"Explanation": "কোনো রেখা (x1, y1) ও (x2, y2) দুইটি বিন্দু দিয়ে গেলে তার সমীকরণ (x - x1)/(x1 - x2) = (y - y1)/(y1 - y2)।"
+},
+{
+"TopicName": "Angle থেকে Slope নির্ণয়",
+"Explanation": "রেখাটি x-axis-এর সঙ্গে 135° কোণ উৎপন্ন করলে slope m = tan135° = -1। তাই (3,-2) বিন্দুগামী রেখার সমীকরণ y + 2 = -1(x - 3), অর্থাৎ x + y - 1 = 0।"
+},
+{
+"TopicName": "Intercept Form",
+"Explanation": "যদি সরলরেখা x-axis থেকে a এবং y-axis থেকে b অংশ কর্তন করে, তবে রেখার সমীকরণ x/a + y/b = 1।"
+},
+{
+"TopicName": "Intercept দিয়ে ক্ষেত্রফল",
+"Explanation": "কোনো রেখা x-axis ও y-axis থেকে যথাক্রমে a ও b অংশ কর্তন করলে অক্ষদ্বয়ের সঙ্গে গঠিত triangle-এর ক্ষেত্রফল A = 1/2 |ab|।"
+},
+{
+"TopicName": "Intercept-এর মধ্যবিন্দু",
+"Explanation": "x-axis ও y-axis থেকে কর্তিত অংশের প্রান্তবিন্দু (a,0) ও (0,b)। তাই তাদের মধ্যবিন্দু হলো (a/2, b/2)।"
+},
+{
+"TopicName": "Normal Form",
+"Explanation": "মূলবিন্দু থেকে কোনো সরলরেখার ওপর অঙ্কিত লম্বের দৈর্ঘ্য p এবং সেই লম্ব x-axis-এর ধনাত্মক দিকের সঙ্গে α কোণ উৎপন্ন করলে রেখার সমীকরণ x cosα + y sinα = p।"
+},
+{
+"TopicName": "Normal Form Example",
+"Explanation": "যদি p = 5 এবং α = 30° হয়, তবে x cos30° + y sin30° = 5। অর্থাৎ (√3/2)x + (1/2)y = 5, তাই রেখার সমীকরণ √3x + y = 10।"
+},
+{
+"TopicName": "দুটি সরলরেখার মধ্যবর্তী কোণ",
+"Explanation": "দুটি রেখার slope m1 ও m2 হলে তাদের মধ্যবর্তী কোণ θ এর জন্য tanθ = ±(m1 - m2)/(1 + m1m2)। সূক্ষ্মকোণের জন্য সাধারণত absolute value নেওয়া হয়।"
+},
+{
+"TopicName": "Parallel Lines",
+"Explanation": "দুটি সরলরেখা parallel বা সমান্তরাল হলে তাদের slope সমান হয়। অর্থাৎ m1 = m2।"
+},
+{
+"TopicName": "Perpendicular Lines",
+"Explanation": "দুটি সরলরেখা পরস্পর perpendicular বা লম্ব হলে তাদের slope-এর গুণফল -1 হয়। অর্থাৎ m1 × m2 = -1।"
+},
+{
+"TopicName": "ax + by + c = 0 রেখার সমান্তরাল রেখা",
+"Explanation": "ax + by + c = 0 রেখার সমান্তরাল যেকোনো রেখার সমীকরণ ax + by + k = 0। এখানে k-এর মান প্রদত্ত বিন্দুগামী শর্ত থেকে বের করতে হয়।"
+},
+{
+"TopicName": "ax + by + c = 0 রেখার লম্ব রেখা",
+"Explanation": "ax + by + c = 0 রেখার ওপর লম্ব যেকোনো রেখার সমীকরণ bx - ay + k = 0। k-এর মান রেখাটি যে বিন্দু দিয়ে যায় তা বসিয়ে নির্ণয় করতে হয়।"
+},
+{
+"TopicName": "Point থেকে Line-এর দূরত্ব",
+"Explanation": "P(x1, y1) বিন্দু থেকে ax + by + c = 0 রেখার লম্ব দূরত্ব d = |ax1 + by1 + c| / √(a² + b²)।"
+},
+{
+"TopicName": "দুটি সমান্তরাল রেখার দূরত্ব",
+"Explanation": "দুটি সমান্তরাল রেখা ax + by + c1 = 0 এবং ax + by + c2 = 0 হলে তাদের মধ্যবর্তী দূরত্ব d = |c1 - c2| / √(a² + b²)।"
+},
+{
+"TopicName": "Intersection Passing Line",
+"Explanation": "দুটি রেখা L1 = 0 এবং L2 = 0 হলে তাদের ছেদবিন্দুগামী যেকোনো রেখার সমীকরণ L1 + kL2 = 0।"
+},
+{
+"TopicName": "Concurrent Lines",
+"Explanation": "তিনটি রেখা একই বিন্দুতে মিলিত হলে তাদের concurrent বলে। তিনটি রেখা concurrent হওয়ার শর্ত হলো তাদের coefficient দ্বারা গঠিত determinant-এর মান 0।"
+},
+{
+"TopicName": "Angle Bisector",
+"Explanation": "দুটি রেখা a1x + b1y + c1 = 0 এবং a2x + b2y + c2 = 0 হলে তাদের angle bisector-এর সমীকরণ: (a1x+b1y+c1)/√(a1²+b1²) = ±(a2x+b2y+c2)/√(a2²+b2²)।"
+},
+{
+"TopicName": "সূক্ষ্মকোণ ও স্থূলকোণের সমদ্বিখণ্ডক",
+"Explanation": "Angle bisector নির্ণয়ের আগে c1 ও c2 ধনাত্মক করা হয়। যদি a1a2 + b1b2 > 0 হয়, তবে + চিহ্ন স্থূলকোণের এবং - চিহ্ন সূক্ষ্মকোণের সমদ্বিখণ্ডক দেয়। যদি মান < 0 হয়, তবে উল্টো হবে।"
+},
+{
+"TopicName": "Reflection of a Point",
+"Explanation": "কোনো বিন্দু P(x1,y1)-এর ax + by + c = 0 রেখার সাপেক্ষে প্রতিবিম্ব Q(x2,y2) হলে PQ রেখাটি mirror line-এর ওপর লম্ব হবে এবং PQ-এর মধ্যবিন্দু mirror line-এর ওপর অবস্থিত হবে।"
+},
+{
+"TopicName": "Reflection Example",
+"Explanation": "x - y + 1 = 0 রেখার সাপেক্ষে (1,4) বিন্দুর প্রতিবিম্ব Q(h,k) ধরলে midpoint রেখার ওপর থাকবে এবং PQ-এর slope mirror line-এর slope-এর negative reciprocal হবে। সমাধানে h = 3, k = 2 পাওয়া যায়। তাই প্রতিবিম্ব বিন্দু (3,2)।"
+}
+]
+},
+{
+"Chapter": "বৃত্ত",
+"Topic": [
+{
+"TopicName": "বৃত্তের আদর্শ সমীকরণ",
+"Explanation": "যদি বৃত্তের কেন্দ্র (h, k) এবং ব্যাসার্ধ r হয়, তবে বৃত্তের আদর্শ সমীকরণ হলো (x - h)^2 + (y - k)^2 = r^2।"
+},
+{
+"TopicName": "বৃত্তের সাধারণ সমীকরণ",
+"Explanation": "বৃত্তের সাধারণ সমীকরণ হলো x^2 + y^2 + 2gx + 2fy + c = 0। এখানে কেন্দ্র (-g, -f) এবং ব্যাসার্ধ √(g^2 + f^2 - c)।"
+},
+{
+"TopicName": "বাস্তব বৃত্ত হওয়ার শর্ত",
+"Explanation": "x^2 + y^2 + 2gx + 2fy + c = 0 সমীকরণটি বাস্তব বৃত্ত নির্দেশ করবে যদি g^2 + f^2 - c ≥ 0 হয়। কারণ ব্যাসার্ধের মান বাস্তব হতে হবে।"
+},
+{
+"TopicName": "সাধারণ সমীকরণ থেকে কেন্দ্র ও ব্যাসার্ধ",
+"Explanation": "বৃত্তের সমীকরণে x^2 ও y^2-এর সহগ 1 করে সাধারণ রূপের সঙ্গে তুলনা করতে হয়। তারপর 2g, 2f ও c নির্ণয় করে কেন্দ্র (-g, -f) এবং ব্যাসার্ধ √(g^2+f^2-c) বের করতে হয়।"
+},
+{
+"TopicName": "অক্ষ থেকে কর্তিত অংশ",
+"Explanation": "বৃত্ত x^2 + y^2 + 2gx + 2fy + c = 0 হলে x-axis থেকে কর্তিত অংশ 2√(g^2 - c) এবং y-axis থেকে কর্তিত অংশ 2√(f^2 - c)।"
+},
+{
+"TopicName": "x-axis স্পর্শ করার শর্ত",
+"Explanation": "বৃত্ত x-axis-কে স্পর্শ করবে যদি কেন্দ্র থেকে x-axis-এর দূরত্ব ব্যাসার্ধের সমান হয়। সাধারণ সমীকরণের ক্ষেত্রে শর্ত হলো g^2 = c।"
+},
+{
+"TopicName": "y-axis স্পর্শ করার শর্ত",
+"Explanation": "বৃত্ত y-axis-কে স্পর্শ করবে যদি কেন্দ্র থেকে y-axis-এর দূরত্ব ব্যাসার্ধের সমান হয়। সাধারণ সমীকরণের ক্ষেত্রে শর্ত হলো f^2 = c।"
+},
+{
+"TopicName": "উভয় অক্ষ স্পর্শ করার শর্ত",
+"Explanation": "বৃত্ত উভয় অক্ষকে স্পর্শ করলে সাধারণ সমীকরণের ক্ষেত্রে g^2 = f^2 = c হয়। প্রথম চতুর্ভাগে কেন্দ্র সাধারণত (r, r) এবং ব্যাসার্ধ r ধরা যায়।"
+},
+{
+"TopicName": "উভয় অক্ষ স্পর্শী বৃত্ত",
+"Explanation": "যদি কোনো বৃত্ত উভয় অক্ষকে স্পর্শ করে এবং প্রথম চতুর্ভাগে থাকে, তবে কেন্দ্র (r, r) এবং ব্যাসার্ধ r হয়। তাই সমীকরণ হয় (x-r)^2 + (y-r)^2 = r^2।"
+},
+{
+"TopicName": "ব্যাসের প্রান্তবিন্দু বিশিষ্ট বৃত্ত",
+"Explanation": "যদি বৃত্তের ব্যাসের প্রান্তবিন্দু A(x1, y1) ও B(x2, y2) হয়, তবে বৃত্তের সমীকরণ: (x - x1)(x - x2) + (y - y1)(y - y2) = 0।"
+},
+{
+"TopicName": "Diameter Form Example",
+"Explanation": "A(3,2) ও B(-1,4) ব্যাসের প্রান্তবিন্দু হলে বৃত্তের সমীকরণ: (x-3)(x+1) + (y-2)(y-4) = 0। সরল করলে x^2 + y^2 - 2x - 6y + 5 = 0।"
+},
+{
+"TopicName": "তিনটি বিন্দুগামী বৃত্ত",
+"Explanation": "তিনটি বিন্দু দিয়ে অতিক্রমকারী বৃত্তের সমীকরণ নির্ণয়ে প্রথমে x^2 + y^2 + 2gx + 2fy + c = 0 ধরা হয়। এরপর তিনটি বিন্দু বসিয়ে g, f, c নির্ণয় করে মূল সমীকরণে বসাতে হয়।"
+},
+{
+"TopicName": "Circle Through Three Points Example",
+"Explanation": "(0,0), (2,0), (0,4) বিন্দুগামী বৃত্তের জন্য c = 0, g = -1 এবং f = -2 পাওয়া যায়। তাই বৃত্তের সমীকরণ x^2 + y^2 - 2x - 4y = 0।"
+},
+{
+"TopicName": "কেন্দ্র নির্দিষ্ট সরলরেখার ওপর অবস্থিত",
+"Explanation": "যদি বৃত্তের কেন্দ্র (-g, -f) কোনো সরলরেখা ax + by + d = 0-এর ওপর থাকে, তবে -ag - bf + d = 0 হবে। এই শর্তের সঙ্গে বিন্দুগামী শর্ত ব্যবহার করে বৃত্তের সমীকরণ নির্ণয় করা যায়।"
+},
+{
+"TopicName": "Center on Given Line Method",
+"Explanation": "যদি বৃত্ত নির্দিষ্ট দুটি বিন্দু দিয়ে যায় এবং কেন্দ্র একটি নির্দিষ্ট রেখার ওপর থাকে, তবে সাধারণ সমীকরণ ধরে দুটি বিন্দু বসিয়ে দুটি সমীকরণ এবং কেন্দ্রের শর্ত থেকে আরেকটি সমীকরণ পাওয়া যায়। এগুলো সমাধান করে g, f, c নির্ণয় করতে হয়।"
+},
+{
+"TopicName": "বৃত্তের স্পর্শক",
+"Explanation": "কোনো সরলরেখা বৃত্তকে একমাত্র একটি বিন্দুতে স্পর্শ করলে তাকে বৃত্তের স্পর্শক বলে। স্পর্শকের ক্ষেত্রে কেন্দ্র থেকে ঐ রেখার লম্ব দূরত্ব ব্যাসার্ধের সমান হয়।"
+},
+{
+"TopicName": "স্পর্শ করার শর্ত",
+"Explanation": "ax + by + c = 0 সরলরেখাটি কোনো বৃত্তের স্পর্শক হবে যদি বৃত্তের কেন্দ্র থেকে রেখার লম্ব দূরত্ব d বৃত্তের ব্যাসার্ধ r-এর সমান হয়। অর্থাৎ d = r।"
+},
+{
+"TopicName": "x^2 + y^2 = r^2 বৃত্তের স্পর্শক",
+"Explanation": "x^2 + y^2 = r^2 বৃত্তের ওপর অবস্থিত (x1, y1) বিন্দুতে স্পর্শকের সমীকরণ হলো xx1 + yy1 = r^2।"
+},
+{
+"TopicName": "y = mx + c রেখার Tangency Condition",
+"Explanation": "y = mx + c রেখাটি x^2 + y^2 = a^2 বৃত্তকে স্পর্শ করবে যদি c = ±a√(1 + m^2) হয়। এটি কেন্দ্র থেকে রেখার দূরত্ব ব্যাসার্ধের সমান করে পাওয়া যায়।"
+},
+{
+"TopicName": "বৃত্তের অভিলম্ব",
+"Explanation": "বৃত্তের কোনো বিন্দুতে অঙ্কিত অভিলম্ব বা normal সবসময় বৃত্তের কেন্দ্রগামী হয়। তাই অভিলম্বের সমীকরণ পেতে কেন্দ্র ও স্পর্শবিন্দু দিয়ে অতিক্রমকারী রেখার সমীকরণ নির্ণয় করতে হয়।"
+},
+{
+"TopicName": "Normal Example",
+"Explanation": "x^2 + y^2 = 25 বৃত্তের কেন্দ্র (0,0)। (3,4) বিন্দুতে normal কেন্দ্র ও (3,4) বিন্দু দিয়ে যাবে। তাই অভিলম্বের সমীকরণ 4x - 3y = 0।"
+},
+{
+"TopicName": "স্পর্শকের দৈর্ঘ্য",
+"Explanation": "বহিঃস্থ বিন্দু P(x1, y1) থেকে x^2 + y^2 + 2gx + 2fy + c = 0 বৃত্তে অঙ্কিত স্পর্শকের দৈর্ঘ্য L = √(x1^2 + y1^2 + 2gx1 + 2fy1 + c)।"
+},
+{
+"TopicName": "স্পর্শকের দৈর্ঘ্যে সতর্কতা",
+"Explanation": "স্পর্শকের দৈর্ঘ্যের সূত্র ব্যবহারের আগে বৃত্তের সমীকরণে x^2 ও y^2-এর সহগ অবশ্যই 1 করতে হবে। না হলে g, f ও c ভুল হবে।"
+},
+{
+"TopicName": "দুটি বৃত্তের বহিঃস্পর্শ",
+"Explanation": "দুটি বৃত্তের কেন্দ্র C1, C2 এবং ব্যাসার্ধ r1, r2 হলে তারা বহিঃস্পর্শ করবে যদি C1C2 = r1 + r2 হয়।"
+},
+{
+"TopicName": "দুটি বৃত্তের অন্তঃস্পর্শ",
+"Explanation": "দুটি বৃত্ত অন্তঃস্পর্শ করবে যদি তাদের কেন্দ্রদ্বয়ের দূরত্ব C1C2 = |r1 - r2| হয়।"
+},
+{
+"TopicName": "সাধারণ জ্যা",
+"Explanation": "দুটি বৃত্ত S1 = 0 এবং S2 = 0 হলে তাদের সাধারণ জ্যার সমীকরণ S1 - S2 = 0। তবে শর্ত হলো দুই সমীকরণে x^2 ও y^2-এর সহগ সমজাতীয় বা একই হতে হবে।"
+},
+{
+"TopicName": "সাধারণ জ্যার দৈর্ঘ্য",
+"Explanation": "সাধারণ জ্যার সমীকরণ বের করার পর একটি বৃত্তের কেন্দ্র থেকে জ্যা-র দূরত্ব d নির্ণয় করতে হয়। যদি বৃত্তের ব্যাসার্ধ r হয়, তবে জ্যার দৈর্ঘ্য = 2√(r^2 - d^2)।"
+},
+{
+"TopicName": "বৃত্তের সাপেক্ষে বিন্দুর অবস্থান",
+"Explanation": "বৃত্ত S(x,y) = x^2 + y^2 + 2gx + 2fy + c = 0 হলে কোনো বিন্দু P(x1,y1)-এর জন্য S(x1,y1) > 0 হলে বিন্দুটি বৃত্তের বাইরে, S(x1,y1) = 0 হলে বৃত্তের ওপর এবং S(x1,y1) < 0 হলে বৃত্তের ভিতরে থাকে।"
+},
+{
+"TopicName": "Point Position Example",
+"Explanation": "(2,-1) বিন্দুটি x^2 + y^2 - 4x + 2y + 1 = 0 বৃত্তে বসালে S(2,-1) = -4 পাওয়া যায়। যেহেতু মান ঋণাত্মক, তাই বিন্দুটি বৃত্তের ভিতরে অবস্থিত।"
+},
+{
+"TopicName": "জ্যার মধ্যবিন্দু দেওয়া থাকলে জ্যার সমীকরণ",
+"Explanation": "বৃত্ত x^2 + y^2 + 2gx + 2fy + c = 0-এর কোনো জ্যার মধ্যবিন্দু P(x1,y1) হলে জ্যার সমীকরণ নির্ণয়ের শর্টকাট হলো T = S1।"
+},
+{
+"TopicName": "T = S1 সূত্র",
+"Explanation": "T = xx1 + yy1 + g(x+x1) + f(y+y1) + c এবং S1 = x1^2 + y1^2 + 2gx1 + 2fy1 + c। জ্যার মধ্যবিন্দু দেওয়া থাকলে এই সূত্র ব্যবহার করে জ্যার সমীকরণ পাওয়া যায়।"
+},
+{
+"TopicName": "Chord Midpoint Example",
+"Explanation": "x^2 + y^2 - 4x - 6y - 3 = 0 বৃত্তে g = -2, f = -3, c = -3 এবং জ্যার মধ্যবিন্দু (1,2)। T = S1 সূত্র ব্যবহার করলে জ্যার সমীকরণ x + y - 3 = 0 পাওয়া যায়।"
+}
+]
+},
+{
+"Chapter": "সংযুক্ত কোণের ত্রিকোণমিতিক অনুপাত",
+"Topic": [
+{
+"TopicName": "সংযুক্ত কোণের অনুপাত",
+"Explanation": "সংযুক্ত কোণ বলতে n×π/2 ± θ বা n×90° ± θ আকারের কোণকে বোঝায়। এসব কোণের ত্রিকোণমিতিক অনুপাত নির্ণয়ে n জোড় না বিজোড় এবং কোণটি কোন quadrant-এ আছে তা দেখতে হয়।"
+},
+{
+"TopicName": "n জোড় হলে অনুপাতের নিয়ম",
+"Explanation": "n জোড় হলে trigonometric ratio অপরিবর্তিত থাকে। অর্থাৎ sin → sin, cos → cos, tan → tan, cot → cot, sec → sec এবং cosec → cosec থাকে।"
+},
+{
+"TopicName": "n বিজোড় হলে অনুপাতের নিয়ম",
+"Explanation": "n বিজোড় হলে ratio co-function-এ পরিবর্তিত হয়। যেমন sin ↔ cos, tan ↔ cot এবং sec ↔ cosec। এরপর quadrant অনুযায়ী চিহ্ন বসাতে হয়।"
+},
+{
+"TopicName": "ASTC Rule",
+"Explanation": "ASTC rule অনুযায়ী ১ম চতুর্ভাগে সব ratio ধনাত্মক, ২য় চতুর্ভাগে শুধু sin ও cosec ধনাত্মক, ৩য় চতুর্ভাগে tan ও cot ধনাত্মক এবং ৪র্থ চতুর্ভাগে cos ও sec ধনাত্মক।"
+},
+{
+"TopicName": "ঋণাত্মক কোণের নিয়ম",
+"Explanation": "ঋণাত্মক কোণের ক্ষেত্রে cos(-θ) = cosθ এবং sec(-θ) = secθ। কিন্তু sin(-θ) = -sinθ, tan(-θ) = -tanθ, cot(-θ) = -cotθ এবং cosec(-θ) = -cosecθ।"
+},
+{
+"TopicName": "cot(-25π/4) Example",
+"Explanation": "cot(-25π/4) = -cot(25π/4)। আবার 25π/4 = 6π + π/4। যেহেতু n = 12 জোড়, তাই cot অপরিবর্তিত থাকবে। তাই মান = -cot(π/4) = -1।"
+},
+{
+"TopicName": "Trigonometric Series",
+"Explanation": "sin²θ বা cos²θ-এর ধারায় প্রথম পদকে শেষ পদের সঙ্গে এবং দ্বিতীয় পদকে শেষের আগের পদের সঙ্গে জোড়া মেলাতে হয়। এরপর sin²θ + cos²θ = 1 সূত্র ব্যবহার করে মান বের করা হয়।"
+},
+{
+"TopicName": "Series-এর পদসংখ্যা",
+"Explanation": "ত্রিকোণমিতিক ধারায় মোট পদসংখ্যা নির্ণয়ের সূত্র: মোট পদসংখ্যা = (শেষ কোণ - প্রথম কোণ) / সাধারণ ব্যবধান + 1।"
+},
+{
+"TopicName": "sin² Series Example",
+"Explanation": "sin²(π/8) + sin²(3π/8) + sin²(5π/8) + sin²(7π/8) ধারায় sin²(5π/8) = cos²(π/8) এবং sin²(3π/8) = cos²(π/8)। জোড়া করলে দুইবার sin²θ + cos²θ পাওয়া যায়। তাই মান 2।"
+},
+{
+"TopicName": "sin(A ± B)",
+"Explanation": "যৌগিক কোণের sine সূত্র হলো sin(A ± B) = sinA cosB ± cosA sinB। যোগে + এবং বিয়োগে - চিহ্ন থাকে।"
+},
+{
+"TopicName": "cos(A ± B)",
+"Explanation": "যৌগিক কোণের cosine সূত্র হলো cos(A ± B) = cosA cosB ∓ sinA sinB। এখানে চিহ্ন উল্টো হয়; অর্থাৎ cos(A+B)-এ minus এবং cos(A-B)-এ plus।"
+},
+{
+"TopicName": "tan(A ± B)",
+"Explanation": "যৌগিক কোণের tangent সূত্র হলো tan(A ± B) = (tanA ± tanB)/(1 ∓ tanA tanB)। এখানে denominator-এর চিহ্ন numerator-এর বিপরীত হয়।"
+},
+{
+"TopicName": "tan(45° + θ)",
+"Explanation": "tan(45° + θ) = (1 + tanθ)/(1 - tanθ)। আবার এটিকে (cosθ + sinθ)/(cosθ - sinθ) আকারেও লেখা যায়।"
+},
+{
+"TopicName": "tan(A+B) Example",
+"Explanation": "যদি tanA = 5/6 এবং tanB = 1/11 হয়, তবে tan(A+B) = [(5/6)+(1/11)]/[1-(5/6)(1/11)] = 1। তাই A+B = 45°।"
+},
+{
+"TopicName": "Sum to Product Formula",
+"Explanation": "যোগফল বা বিয়োগফলকে গুণফলে রূপান্তর করার সূত্রগুলো হলো: sinC + sinD = 2sin((C+D)/2)cos((C-D)/2), sinC - sinD = 2cos((C+D)/2)sin((C-D)/2)।"
+},
+{
+"TopicName": "Cosine Sum to Product Formula",
+"Explanation": "cosC + cosD = 2cos((C+D)/2)cos((C-D)/2) এবং cosC - cosD = 2sin((C+D)/2)sin((D-C)/2)। cosC - cosD সূত্রে শেষে D-C ব্যবহৃত হয়।"
+},
+{
+"TopicName": "Product to Sum Formula",
+"Explanation": "গুণফলকে যোগফল বা বিয়োগফলে রূপান্তরের সূত্র: 2sinAcosB = sin(A+B) + sin(A-B), 2cosAsinB = sin(A+B) - sin(A-B), 2cosAcosB = cos(A+B) + cos(A-B), 2sinAsinB = cos(A-B) - cos(A+B)।"
+},
+{
+"TopicName": "cos20 cos40 cos60 cos80",
+"Explanation": "cos20° cos40° cos60° cos80°-এ cos60° = 1/2 বসিয়ে product-to-sum formula ব্যবহার করলে ধাপে ধাপে cos80° terms cancel হয়ে যায় এবং শেষ মান 1/16 পাওয়া যায়।"
+},
+{
+"TopicName": "sin 2A",
+"Explanation": "গুণিতক কোণের গুরুত্বপূর্ণ সূত্র: sin2A = 2sinAcosA। tangent আকারে sin2A = 2tanA/(1+tan²A)।"
+},
+{
+"TopicName": "cos 2A",
+"Explanation": "cos2A-এর সূত্রগুলো হলো cos2A = cos²A - sin²A = 2cos²A - 1 = 1 - 2sin²A = (1 - tan²A)/(1 + tan²A)।"
+},
+{
+"TopicName": "1 ± cos2A সূত্র",
+"Explanation": "দুটি খুব গুরুত্বপূর্ণ সূত্র হলো 1 + cos2A = 2cos²A এবং 1 - cos2A = 2sin²A। এগুলো calculus ও trigonometry proof-এ খুব বেশি ব্যবহৃত হয়।"
+},
+{
+"TopicName": "tan 2A",
+"Explanation": "tan2A = 2tanA/(1 - tan²A)। এখানে denominator শূন্য হলে tan2A অসংজ্ঞায়িত হয়।"
+},
+{
+"TopicName": "sin 3A",
+"Explanation": "Triple angle formula হলো sin3A = 3sinA - 4sin³A। তাই 4sin³A = 3sinA - sin3A।"
+},
+{
+"TopicName": "cos 3A",
+"Explanation": "Triple angle formula হলো cos3A = 4cos³A - 3cosA। তাই 4cos³A = 3cosA + cos3A।"
+},
+{
+"TopicName": "sin3A ও cos3A Example",
+"Explanation": "প্রমাণে sin3A/sinA - cos3A/cosA কে এক ভগ্নাংশে নিলে লব হয় sin3AcosA - cos3AsinA = sin(3A-A) = sin2A। এরপর sin2A = 2sinAcosA বসালে মান 2 হয়।"
+},
+{
+"TopicName": "Sub-multiple Angle",
+"Explanation": "গুণিতক কোণের সূত্রে 2A-এর জায়গায় θ এবং A-এর জায়গায় θ/2 বসালে sub-multiple angle formula পাওয়া যায়। যেমন sinθ = 2sin(θ/2)cos(θ/2)।"
+},
+{
+"TopicName": "Half Angle Formula",
+"Explanation": "Half angle সূত্রগুলো হলো 1 + cosθ = 2cos²(θ/2) এবং 1 - cosθ = 2sin²(θ/2)। এগুলো tan(θ/2) প্রমাণে ব্যবহার হয়।"
+},
+{
+"TopicName": "tan(θ/2) Formula",
+"Explanation": "tan(θ/2) = sinθ/(1+cosθ)। কারণ sinθ = 2sin(θ/2)cos(θ/2) এবং 1+cosθ = 2cos²(θ/2) বসালে ফল হয় tan(θ/2)।"
+},
+{
+"TopicName": "A+B+C = π",
+"Explanation": "ত্রিভুজে A+B+C = π। তাই A+B = π-C। ফলে sin(A+B) = sinC, cos(A+B) = -cosC এবং sin((A+B)/2) = cos(C/2)।"
+},
+{
+"TopicName": "Conditional Trigonometric Identity",
+"Explanation": "A+B+C = π হলে অনেক identity প্রমাণে A+B-কে π-C রূপে লিখতে হয়। যেমন cos(A+B) = -cosC ব্যবহার করে cos²A + cos²B + cos²C = 1 - 2cosAcosBcosC প্রমাণ করা যায়।"
+},
+{
+"TopicName": "cos²A + cos²B + cos²C Identity",
+"Explanation": "A+B+C = π হলে cos²A + cos²B + cos²C = 1 - 2cosAcosBcosC। প্রমাণে 2cos²θ = 1 + cos2θ এবং cosC + cosD formula ব্যবহার করা হয়।"
+},
+{
+"TopicName": "Sine Law",
+"Explanation": "ত্রিভুজ ABC-তে sine law হলো a/sinA = b/sinB = c/sinC = 2R। এখানে a, b, c যথাক্রমে A, B, C কোণের বিপরীত বাহু এবং R হলো পরিব্যাসার্ধ।"
+},
+{
+"TopicName": "Cosine Law",
+"Explanation": "ত্রিভুজ ABC-তে cosine law হলো cosA = (b²+c²-a²)/(2bc), cosB = (c²+a²-b²)/(2ca) এবং cosC = (a²+b²-c²)/(2ab)।"
+},
+{
+"TopicName": "ত্রিভুজের ক্ষেত্রফল",
+"Explanation": "ত্রিভুজের ক্ষেত্রফল Δ = 1/2 bc sinA = 1/2 ca sinB। Heron's formula অনুযায়ী Δ = √[s(s-a)(s-b)(s-c)], যেখানে s = (a+b+c)/2।"
+},
+{
+"TopicName": "Sine Law Proof Example",
+"Explanation": "Sine law থেকে a = 2RsinA, b = 2RsinB এবং c = 2RsinC বসালে a(sinB-sinC)+b(sinC-sinA)+c(sinA-sinB)-এর সব পদ cancel হয়ে 0 হয়।"
+},
+{
+"TopicName": "Trigonometric Equation",
+"Explanation": "ত্রিকোণমিতিক সমীকরণে সাধারণ সমাধান বের করতে sin, cos ও tan-এর standard solution ব্যবহার করতে হয়। এখানে n ∈ Z বা পূর্ণসংখ্যা।"
+},
+{
+"TopicName": "sinθ = sinα",
+"Explanation": "যদি sinθ = sinα হয়, তবে সাধারণ সমাধান θ = nπ + (-1)^nα, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "cosθ = cosα",
+"Explanation": "যদি cosθ = cosα হয়, তবে সাধারণ সমাধান θ = 2nπ ± α, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "tanθ = tanα",
+"Explanation": "যদি tanθ = tanα হয়, তবে সাধারণ সমাধান θ = nπ + α, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "cos3x = cos2x",
+"Explanation": "cos3x = cos2x হলে 3x = 2nπ ± 2x। তাই x = 2nπ অথবা x = 2nπ/5, যেখানে n ∈ Z।"
+},
+{
+"TopicName": "a cosθ + b sinθ = c",
+"Explanation": "a cosθ + b sinθ = c আকারের সমীকরণ সমাধানে উভয় পক্ষকে √(a²+b²) দ্বারা ভাগ করতে হয়। এরপর সমীকরণকে cos(θ-α) = k বা sin(θ+α) = k আকারে রূপান্তর করা হয়।"
+},
+{
+"TopicName": "sinx + cosx = 1",
+"Explanation": "sinx + cosx = 1 সমীকরণে উভয় পক্ষকে √2 দ্বারা ভাগ করলে cos(x - π/4) = cos(π/4) পাওয়া যায়। তাই সাধারণ সমাধান x = 2nπ অথবা x = 2nπ + π/2।"
+}
+]
+},
+{
+"Chapter": "অন্তরীকরণ",
+"Topic": [
+{
+"TopicName": "Limit",
+"Explanation": "কোনো চলক নির্দিষ্ট মানের দিকে ধাবিত হলে function-এর মান যে নির্দিষ্ট মানের দিকে ধাবিত হয়, তাকে limit বলে। Differentiation বুঝতে limit খুব গুরুত্বপূর্ণ।"
+},
+{
+"TopicName": "গুরুত্বপূর্ণ Limit Formula",
+"Explanation": "গুরুত্বপূর্ণ limit সূত্রগুলো হলো: lim x→0 sinx/x = 1, lim x→0 tanx/x = 1, lim x→a (x^n-a^n)/(x-a) = n a^(n-1), lim x→0 ln(1+x)/x = 1 এবং lim x→0 (e^x-1)/x = 1। এখানে angle অবশ্যই radian-এ হতে হবে।"
+},
+{
+"TopicName": "L'Hôpital's Rule",
+"Explanation": "কোনো limit-এ মান বসানোর পর যদি 0/0 বা ∞/∞ আকার আসে, তবে numerator ও denominator-কে আলাদাভাবে differentiate করে limit নির্ণয় করা যায়। সূত্র: lim f(x)/g(x) = lim f'(x)/g'(x)।"
+},
+{
+"TopicName": "Limit Example",
+"Explanation": "lim x→0 (1-cos7x)/(3x^2) নির্ণয়ে 1-cos2θ = 2sin²θ সূত্র ব্যবহার করলে 1-cos7x = 2sin²(7x/2)। এরপর sinθ/θ = 1 সূত্র প্রয়োগ করলে মান হয় 49/6।"
+},
+{
+"TopicName": "L'Hôpital Shortcut Example",
+"Explanation": "lim x→0 (1-cos7x)/(3x^2)-এ x=0 বসালে 0/0 আসে। একবার differentiate করলে 7sin7x/6x, আবার 0/0 আসে। দ্বিতীয়বার differentiate করলে 49cos7x/6 পাওয়া যায়। x=0 বসালে মান 49/6।"
+},
+{
+"TopicName": "First Principle",
+"Explanation": "মূল নিয়মে differentiation করতে f'(x) = lim h→0 [f(x+h)-f(x)]/h সূত্র ব্যবহার করা হয়। এটি derivative-এর মৌলিক সংজ্ঞা।"
+},
+{
+"TopicName": "sinx-এর First Principle",
+"Explanation": "f(x)=sinx হলে f'(x)=lim h→0 [sin(x+h)-sinx]/h। sinC-sinD = 2cos((C+D)/2)sin((C-D)/2) সূত্র ব্যবহার করলে মান হয় cosx। তাই d/dx(sinx)=cosx।"
+},
+{
+"TopicName": "Power Rule",
+"Explanation": "বীজগাণিতিক function-এর differentiation-এর গুরুত্বপূর্ণ সূত্র হলো d/dx(x^n) = n x^(n-1)। এখানে n যেকোনো বাস্তব সংখ্যা হতে পারে।"
+},
+{
+"TopicName": "Logarithmic ও Exponential Derivative",
+"Explanation": "গুরুত্বপূর্ণ সূত্র: d/dx(lnx)=1/x, d/dx(e^x)=e^x এবং d/dx(a^x)=a^x ln a।"
+},
+{
+"TopicName": "Product Rule",
+"Explanation": "দুটি function-এর গুণফল uv হলে derivative হবে d/dx(uv)=u(dv/dx)+v(du/dx)।"
+},
+{
+"TopicName": "Quotient Rule",
+"Explanation": "দুটি function-এর ভাগ u/v হলে derivative হবে d/dx(u/v) = [v(du/dx)-u(dv/dx)]/v²।"
+},
+{
+"TopicName": "Quotient Rule Example",
+"Explanation": "e^x/sinx এর derivative বের করতে u=e^x এবং v=sinx ধরা হয়। Quotient rule প্রয়োগ করলে derivative = [sinx·e^x - e^x·cosx]/sin²x = e^x(sinx-cosx)/sin²x।"
+},
+{
+"TopicName": "Chain Rule",
+"Explanation": "যদি একটি function আরেকটি function-এর ভিতরে থাকে, তবে বাইরের function আগে differentiate করতে হয় এবং পরে ভিতরের function-এর derivative গুণ করতে হয়। সূত্র: d/dx[f(g(x))] = f'(g(x))·g'(x)।"
+},
+{
+"TopicName": "Chain Rule Example",
+"Explanation": "ln(sinx²)-এর derivative বের করতে আগে ln-এর derivative 1/sinx² নেওয়া হয়। তারপর sinx²-এর derivative cosx²·2x। তাই derivative = 2x cotx²।"
+},
+{
+"TopicName": "Inverse Trigonometric Derivative",
+"Explanation": "গুরুত্বপূর্ণ inverse trigonometric derivative: d/dx(sin⁻¹x)=1/√(1-x²), d/dx(cos⁻¹x)=-1/√(1-x²), d/dx(tan⁻¹x)=1/(1+x²), d/dx(cot⁻¹x)=-1/(1+x²)।"
+},
+{
+"TopicName": "Inverse Trigonometric Simplification",
+"Explanation": "Inverse trigonometric function-এর ভিতরে বড় expression থাকলে আগে trigonometric substitution ব্যবহার করে expression সরল করা ভালো। যেমন x=tanθ বসালে 2x/(1-x²) = tan2θ হয়।"
+},
+{
+"TopicName": "tan⁻¹(2x/(1-x²)) Example",
+"Explanation": "tan⁻¹(2x/(1-x²))-এ x=tanθ ধরলে expression হয় tan⁻¹(tan2θ)=2θ=2tan⁻¹x। তাই derivative = 2/(1+x²)।"
+},
+{
+"TopicName": "Variable Power Function",
+"Explanation": "যখন function-এর power-এও variable থাকে, যেমন y=[f(x)]^g(x), তখন সরাসরি power rule ব্যবহার করা যায় না। প্রথমে দুই পাশে ln নিতে হয়, তারপর differentiate করতে হয়।"
+},
+{
+"TopicName": "x^x-এর Derivative",
+"Explanation": "y=x^x হলে ln y = x ln x। দুই পাশে differentiate করলে (1/y)dy/dx = 1 + ln x। তাই dy/dx = x^x(1+lnx)।"
+},
+{
+"TopicName": "Implicit Function",
+"Explanation": "যে function-এ x ও y এমনভাবে মিশে থাকে যে y-কে সহজে আলাদা করা যায় না, তাকে implicit function বলে। যেমন x² + xy + y² = 5।"
+},
+{
+"TopicName": "Implicit Differentiation",
+"Explanation": "Implicit function differentiate করার সময় পুরো equation-কে x-এর সাপেক্ষে differentiate করতে হয় এবং y-এর derivative dy/dx হিসেবে নিতে হয়।"
+},
+{
+"TopicName": "Implicit Differentiation Shortcut",
+"Explanation": "Admission shortcut অনুযায়ী যদি f(x,y)=0 হয়, তবে dy/dx = -fx/fy। এখানে fx হলো y constant রেখে x-এর partial derivative এবং fy হলো x constant রেখে y-এর partial derivative।"
+},
+{
+"TopicName": "x³ + y³ = 3axy Example",
+"Explanation": "x³ + y³ = 3axy differentiate করলে 3x² + 3y² dy/dx = 3a[x dy/dx + y]। সরল করলে dy/dx = (ay - x²)/(y² - ax)।"
+},
+{
+"TopicName": "Parametric Function",
+"Explanation": "যদি x ও y সরাসরি সম্পর্কিত না হয়ে তৃতীয় চলক t বা θ-এর মাধ্যমে প্রকাশিত হয়, তবে তাকে parametric function বলে। যেমন x=f(t), y=g(t)।"
+},
+{
+"TopicName": "Parametric Differentiation",
+"Explanation": "Parametric function-এর ক্ষেত্রে dy/dx = (dy/dt)/(dx/dt)। যদি parameter θ হয়, তবে dy/dx = (dy/dθ)/(dx/dθ)।"
+},
+{
+"TopicName": "Parametric Example",
+"Explanation": "x=acosθ এবং y=bsinθ হলে dx/dθ=-asinθ এবং dy/dθ=bcosθ। তাই dy/dx = (bcosθ)/(-asinθ) = -(b/a)cotθ।"
+},
+{
+"TopicName": "Successive Differentiation",
+"Explanation": "একটি function-কে বারবার differentiate করাকে successive differentiation বলে। প্রথম derivative y1 বা dy/dx, দ্বিতীয় derivative y2 বা d²y/dx² এবং n-তম derivative yn দ্বারা প্রকাশ করা হয়।"
+},
+{
+"TopicName": "Second Derivative Example",
+"Explanation": "যদি y = Asinmx + Bcosmx হয়, তবে dy/dx = m(Acosmx - Bsinmx) এবং d²y/dx² = -m²(Asinmx + Bcosmx)। যেহেতু বন্ধনীর অংশ y, তাই d²y/dx² + m²y = 0।"
+},
+{
+"TopicName": "Tangent-এর ঢাল",
+"Explanation": "কোনো curve y=f(x)-এর ওপর (x1,y1) বিন্দুতে tangent-এর slope হলো m = dy/dx এর মান ঐ বিন্দুতে। অর্থাৎ m = [dy/dx]_(x1,y1)।"
+},
+{
+"TopicName": "Tangent Equation",
+"Explanation": "Curve-এর ওপর (x1,y1) বিন্দুতে tangent-এর equation হলো y - y1 = m(x - x1), যেখানে m হলো tangent-এর slope।"
+},
+{
+"TopicName": "Normal Equation",
+"Explanation": "Normal হলো tangent-এর উপর লম্ব রেখা। Tangent-এর slope m হলে normal-এর slope -1/m। তাই normal-এর equation হলো y - y1 = -(1/m)(x - x1)।"
+},
+{
+"TopicName": "Tangent Example",
+"Explanation": "y = x² - 3x + 2 curve-এর derivative dy/dx = 2x - 3। (1,0) বিন্দুতে slope m = -1। তাই tangent: y - 0 = -1(x - 1), অর্থাৎ x + y - 1 = 0।"
+},
+{
+"TopicName": "Maxima ও Minima",
+"Explanation": "কোনো function-এর স্থানীয় সর্বোচ্চ মানকে maxima বা গুরুমান এবং স্থানীয় সর্বনিম্ন মানকে minima বা লঘুমান বলে। এগুলো বের করতে first ও second derivative ব্যবহার করা হয়।"
+},
+{
+"TopicName": "Maxima-Minima নির্ণয়ের ধাপ",
+"Explanation": "প্রথমে f'(x) ও f''(x) বের করতে হয়। এরপর f'(x)=0 ধরে critical point বের করতে হয়। ঐ point-এ f''(x)<0 হলে maxima এবং f''(x)>0 হলে minima হয়।"
+},
+{
+"TopicName": "Maxima-Minima Example",
+"Explanation": "f(x)=2x³-9x²+12x-3 হলে f'(x)=6x²-18x+12 এবং f''(x)=12x-18। f'(x)=0 থেকে x=1,2। x=1 এ f''<0, তাই গুরুমান f(1)=2। x=2 এ f''>0, তাই লঘুমান f(2)=1।"
+},
+{
+"TopicName": "Rate of Change",
+"Explanation": "কোনো quantity সময়ের সঙ্গে কীভাবে পরিবর্তিত হয়, তা derivative দিয়ে প্রকাশ করা হয়। তাই differentiation rate of change নির্ণয়ের গুরুত্বপূর্ণ পদ্ধতি।"
+},
+{
+"TopicName": "Velocity",
+"Explanation": "সময়ের সাপেক্ষে সরণের পরিবর্তনের হারকে velocity বা বেগ বলে। সূত্র: v = ds/dt।"
+},
+{
+"TopicName": "Acceleration",
+"Explanation": "সময়ের সাপেক্ষে বেগের পরিবর্তনের হারকে acceleration বা ত্বরণ বলে। সূত্র: a = dv/dt = d²s/dt²।"
+},
+{
+"TopicName": "Motion Example",
+"Explanation": "s = 2t³ - 5t² + 4t - 1 হলে velocity v = ds/dt = 6t² - 10t + 4 এবং acceleration a = dv/dt = 12t - 10। t=2 হলে v=8 unit/s এবং a=14 unit/s²।"
+}
+]
+},
+{
+"Chapter": "যোগজীকরণ",
+"Topic": [
+{
+"TopicName": "যোগজীকরণ",
+"Explanation": "যোগজীকরণ বা integration হলো অন্তরীকরণের বিপরীত প্রক্রিয়া। কোনো function-এর anti-derivative নির্ণয় করাই integration-এর মূল কাজ।"
+},
+{
+"TopicName": "Power Rule of Integration",
+"Explanation": "যদি n ≠ -1 হয়, তবে ∫x^n dx = x^(n+1)/(n+1) + c। এটি বীজগাণিতিক function integrate করার সবচেয়ে গুরুত্বপূর্ণ সূত্র।"
+},
+{
+"TopicName": "Logarithmic Integration",
+"Explanation": "∫1/x dx = ln|x| + c। হর ও লবের মধ্যে একই function ও তার derivative থাকলে অনেক সময় logarithmic integration ব্যবহার করা হয়।"
+},
+{
+"TopicName": "Exponential Integration",
+"Explanation": "∫e^x dx = e^x + c এবং ∫a^x dx = a^x/ln a + c। Exponential function integrate করতে এই সূত্রগুলো ব্যবহার করা হয়।"
+},
+{
+"TopicName": "Basic Trigonometric Integration",
+"Explanation": "গুরুত্বপূর্ণ trigonometric integration সূত্রগুলো হলো: ∫sinx dx = -cosx + c, ∫cosx dx = sinx + c, ∫sec²x dx = tanx + c এবং ∫cosec²x dx = -cotx + c।"
+},
+{
+"TopicName": "Coefficient Rule",
+"Explanation": "যদি x-এর পরিবর্তে ax+b থাকে, তবে integration করার পর পুরো ফলাফলকে x-এর সহগ a দ্বারা ভাগ করতে হয়। যেমন ∫cos(ax+b) dx = (1/a)sin(ax+b) + c।"
+},
+{
+"TopicName": "Basic Integration Example",
+"Explanation": "∫(e^(3x) + 1/(2x) - sin5x)dx = e^(3x)/3 + (1/2)ln|x| + cos5x/5 + c। এখানে প্রতিটি পদ আলাদাভাবে integrate করা হয়েছে।"
+},
+{
+"TopicName": "Substitution Method",
+"Explanation": "যদি integrand-এর মধ্যে একটি function এবং তার derivative থাকে, তবে মূল function-কে z ধরে integration সহজ করা যায়। যদি g(x)=z হয়, তবে g'(x)dx = dz।"
+},
+{
+"TopicName": "Substitution Formula",
+"Explanation": "Substitution method-এর সাধারণ রূপ হলো ∫f(g(x))g'(x)dx = ∫f(z)dz, যেখানে z = g(x)।"
+},
+{
+"TopicName": "Log Shortcut",
+"Explanation": "যদি কোনো ভগ্নাংশে denominator-এর derivative numerator-এ থাকে, তবে ∫f'(x)/f(x) dx = ln|f(x)| + c।"
+},
+{
+"TopicName": "Substitution Example",
+"Explanation": "∫tan⁻¹x/(1+x²) dx-এ z = tan⁻¹x ধরলে dz = dx/(1+x²)। তাই integration হয় ∫z dz = z²/2 + c = (tan⁻¹x)²/2 + c।"
+},
+{
+"TopicName": "Trigonometric Identity Based Integration",
+"Explanation": "যেসব trigonometric function সরাসরি integrate করা যায় না, সেগুলোকে identity ব্যবহার করে সহজ form-এ আনতে হয়। যেমন 2sin²x = 1 - cos2x এবং 2cos²x = 1 + cos2x।"
+},
+{
+"TopicName": "sin² Integration",
+"Explanation": "∫sin²3x dx নির্ণয়ে 2sin²θ = 1 - cos2θ ব্যবহার করলে ∫sin²3x dx = 1/2∫(1 - cos6x)dx = x/2 - sin6x/12 + c।"
+},
+{
+"TopicName": "Partial Fraction",
+"Explanation": "যখন integrand ভগ্নাংশ আকারে থাকে এবং denominator factor করা যায়, তখন তাকে partial fraction-এ ভেঙে সহজ logarithmic integration করা হয়।"
+},
+{
+"TopicName": "Partial Fraction Method",
+"Explanation": "∫P(x)/Q(x) dx আকারের integration-এ প্রথমে Q(x)-কে factor করতে হয়। এরপর expression-কে ছোট ছোট ভগ্নাংশে ভেঙে ∫1/x dx = ln|x| সূত্র ব্যবহার করা হয়।"
+},
+{
+"TopicName": "Cover-up Method",
+"Explanation": "যদি denominator আলাদা linear factor-এ ভাঙে, তবে cover-up method ব্যবহার করে partial fraction-এর coefficient দ্রুত বের করা যায়।"
+},
+{
+"TopicName": "Partial Fraction Example",
+"Explanation": "∫1/(x²-5x+6) dx = ∫1/[(x-2)(x-3)] dx। Partial fraction করলে 1/(x-3) - 1/(x-2) পাওয়া যায়। তাই উত্তর ln|(x-3)/(x-2)| + c।"
+},
+{
+"TopicName": "Special Standard Integral 1",
+"Explanation": "∫1/(a²+x²) dx = (1/a)tan⁻¹(x/a) + c। এটি inverse tangent form-এর standard integration।"
+},
+{
+"TopicName": "Special Standard Integral 2",
+"Explanation": "∫1/√(a²-x²) dx = sin⁻¹(x/a) + c। এটি inverse sine form-এর standard integration।"
+},
+{
+"TopicName": "Special Standard Integral 3",
+"Explanation": "∫1/(x²-a²) dx = (1/2a)ln|(x-a)/(x+a)| + c। denominator difference of square হলে এই সূত্র ব্যবহার করা যায়।"
+},
+{
+"TopicName": "Standard Integral Example",
+"Explanation": "∫1/(4+9x²) dx = ∫1/[2²+(3x)²] dx। সূত্র অনুযায়ী উত্তর = (1/6)tan⁻¹(3x/2) + c।"
+},
+{
+"TopicName": "Integration by Parts",
+"Explanation": "দুটি ভিন্ন ধরনের function গুণ আকারে থাকলে integration by parts ব্যবহার করা হয়। সূত্র: ∫u·v dx = u∫v dx - ∫[(du/dx)∫v dx]dx।"
+},
+{
+"TopicName": "LIATE Rule",
+"Explanation": "Integration by parts-এ u নির্বাচন করতে LIATE rule ব্যবহার করা হয়। ক্রম হলো Logarithmic, Inverse Trigonometric, Algebraic, Trigonometric, Exponential। যে function আগে আসে তাকে u ধরা হয়।"
+},
+{
+"TopicName": "Integration by Parts Example",
+"Explanation": "∫x e^x dx-এ LIATE rule অনুযায়ী u=x এবং v=e^x ধরা হয়। তাই ∫x e^x dx = x e^x - ∫e^x dx = e^x(x-1) + c।"
+},
+{
+"TopicName": "Definite Integral",
+"Explanation": "যে integration-এ lower limit ও upper limit দেওয়া থাকে, তাকে definite integral বলে। এখানে integration শেষে constant c যোগ করার প্রয়োজন হয় না।"
+},
+{
+"TopicName": "Definite Integral Formula",
+"Explanation": "যদি ∫a থেকে b পর্যন্ত f(x)dx দেওয়া থাকে এবং F(x) হলো f(x)-এর anti-derivative, তবে ∫a^b f(x)dx = [F(x)]a^b = F(b) - F(a)।"
+},
+{
+"TopicName": "Definite Integral-এ Substitution সতর্কতা",
+"Explanation": "Definite integral-এ substitution করলে শুধু function পরিবর্তন করলেই হবে না; limit-ও নতুন variable অনুযায়ী পরিবর্তন করতে হবে।"
+},
+{
+"TopicName": "Definite Integral Example",
+"Explanation": "∫0^(π/2) sinx dx = [-cosx]0^(π/2) = -[cos(π/2)-cos0] = -[0-1] = 1।"
+},
+{
+"TopicName": "Definite Integral Property",
+"Explanation": "Definite integral-এর গুরুত্বপূর্ণ ধর্ম হলো ∫0^a f(x)dx = ∫0^a f(a-x)dx। Symmetric limit-এর problem সমাধানে এই সূত্র খুব কার্যকর।"
+},
+{
+"TopicName": "Wallis Formula",
+"Explanation": "∫0^(π/2) sin^n x dx বা ∫0^(π/2) cos^n x dx নির্ণয়ে Wallis formula ব্যবহার করা যায়। n বিজোড় হলে ধারাবাহিক ভগ্নাংশ এবং n জোড় হলে ধারাবাহিক ভগ্নাংশের সঙ্গে π/2 গুণ হয়।"
+},
+{
+"TopicName": "Definite Integral Shortcut Example",
+"Explanation": "I = ∫0^(π/2) sinx/(sinx+cosx) dx। Property ব্যবহার করে x-এর জায়গায় π/2-x বসালে I = ∫0^(π/2) cosx/(sinx+cosx) dx। দুইটি যোগ করলে 2I = π/2, তাই I = π/4।"
+},
+{
+"TopicName": "Area Under Curve",
+"Explanation": "y = f(x) curve, x-axis এবং x=a থেকে x=b রেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল A = ∫a^b y dx = ∫a^b f(x) dx।"
+},
+{
+"TopicName": "Circle Area Shortcut",
+"Explanation": "x² + y² = a² বৃত্তের ক্ষেত্রফল πa²। তাই প্রথম চতুর্ভাগে বৃত্তের ক্ষেত্রফল πa²/4।"
+},
+{
+"TopicName": "Parabola Area Example",
+"Explanation": "y² = 4x এবং x = 4 দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রে y = 2√x। parabola x-axis-এর সাপেক্ষে symmetric, তাই ক্ষেত্রফল A = 2∫0^4 2√x dx = 64/3 বর্গ একক।"
+},
+{
+"TopicName": "Area Between Two Curves",
+"Explanation": "দুটি curve y=f(x) ও y=g(x)-এর ছেদবিন্দুর x-coordinate a ও b হলে তাদের মধ্যবর্তী ক্ষেত্রফল A = ∫a^b (y_upper - y_lower) dx।"
+},
+{
+"TopicName": "Upper Curve ও Lower Curve",
+"Explanation": "Area between curves নির্ণয়ে নির্দিষ্ট interval-এ কোন curve উপরে এবং কোন curve নিচে আছে তা আগে নির্ণয় করতে হয়। এরপর upper function থেকে lower function বিয়োগ করে integrate করতে হয়।"
+},
+{
+"TopicName": "Area Between y=x এবং y=x²",
+"Explanation": "y=x এবং y=x² curve-এর ছেদবিন্দু x=0 ও x=1। এই interval-এ y=x উপরে এবং y=x² নিচে। তাই ক্ষেত্রফল A = ∫0^1 (x - x²) dx = 1/6 বর্গ একক।"
+}
+]
+}
+]
