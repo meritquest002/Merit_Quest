@@ -1,29 +1,45 @@
-# Welcome to your Lovable project
+# Merit Quest
 
-This project was built with [Lovable](https://lovable.dev).
+Merit Quest is an educational and examination-preparation platform designed to help students improve their knowledge, test their understanding, and achieve better academic performance through smart and interactive learning tools.
 
-## Build with Lovable
+## About Merit Quest
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Merit Quest provides a complete learning environment where students can practice subject-based MCQs, participate in random and live examinations, analyze their performance, and improve their weak areas.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+The platform includes features such as:
+
+- Subject-based MCQ practice
+- Random and live examinations
+- Detailed exam results and performance analysis
+- Wrong answer practice for improvement
+- Question bookmarking for quick revision
+- Study materials and learning resources
+- Leaderboard ranking system
+- AI-powered educational assistance through AI Tutor
+
+## Mission
+
+Our mission is to make quality examination preparation more organized, interactive, accessible, and effective for every student. Merit Quest aims to support learners by providing the right tools to practice, analyze, and prepare confidently for their academic goals.
+
+## Technology Stack
+
+This project is built using modern web technologies:
+
+- TanStack Start
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+To run the project locally:
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+git clone <repository-url>
+
+cd Merit_Quest
+
+npm install
+
 npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
